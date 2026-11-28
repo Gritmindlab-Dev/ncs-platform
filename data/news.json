@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-28T07:59:36.201698+00:00",
+  "generatedAt": "2026-11-28T20:12:17.824225+00:00",
   "source": "verified official press-release boards only",
   "configuredAgencyCount": 35,
   "totalAgencyCount": 91,
-  "successfulAgencyCount": 17,
-  "itemCount": 1758,
+  "successfulAgencyCount": 19,
+  "itemCount": 1759,
   "health": [
     {
       "agency": "한국전력공사",
@@ -49,7 +49,7 @@
     {
       "agency": "한국가스공사",
       "status": "error",
-      "message": "GET 실패: <urlopen error timed out>"
+      "message": "게시판 구조에서 항목을 찾지 못함 (규칙 재확인 필요)"
     },
     {
       "agency": "한국지역난방공사",
@@ -58,8 +58,8 @@
     },
     {
       "agency": "한국수력원자력",
-      "status": "error",
-      "message": "게시판 구조에서 항목을 찾지 못함 (규칙 재확인 필요)"
+      "status": "ok",
+      "itemCount": 10
     },
     {
       "agency": "한국남동발전",
@@ -118,8 +118,8 @@
     },
     {
       "agency": "기술보증기금",
-      "status": "error",
-      "message": "GET 실패: <urlopen error timed out>"
+      "status": "ok",
+      "itemCount": 10
     },
     {
       "agency": "예금보험공사",
@@ -1993,6 +1993,18 @@
       "date": "2026-11-21",
       "title": "--> [보도참고] 경부선 천안~대전 구간 일반열차 운행 조정 (2보)",
       "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=NDfEmL5Z0bLGxamyu7CJbaWc1bJrnBBdNQoCo7RzgeSWUD1FjTlPFJwdjR6jdPyA?key=911&bbsNo=199&nttNo=27583&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "korail.com",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국철도공사",
+      "type": "공기업",
+      "date": "2026-11-21",
+      "title": "--> [보도참고] 코레일, 22일 첫 차부터 경부선 일반열차 운행 재개 예정",
+      "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=wBnws2R2Vxaa4T39dLE26dThHE1gKzuiRRPcjh1rFFzrPCIEj6kRmNAETxEEldSY?key=911&bbsNo=199&nttNo=27585&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
       "source": "기관 공식 보도자료 게시판",
       "officialDomain": "korail.com",
       "tags": [

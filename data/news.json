@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-01T02:13:39.222720+00:00",
+  "generatedAt": "2026-12-02T02:40:43.001784+00:00",
   "source": "verified official press-release boards only",
   "configuredAgencyCount": 35,
   "totalAgencyCount": 91,
-  "successfulAgencyCount": 18,
-  "itemCount": 1798,
+  "successfulAgencyCount": 19,
+  "itemCount": 1829,
   "health": [
     {
       "agency": "한국전력공사",
@@ -293,8 +293,8 @@
     },
     {
       "agency": "한국관광공사",
-      "status": "error",
-      "message": "게시판 구조에서 항목을 찾지 못함 (규칙 재확인 필요)"
+      "status": "ok",
+      "itemCount": 15
     },
     {
       "agency": "한국광해광업공단",
@@ -464,6 +464,92 @@
   ],
   "items": [
     {
+      "agency": "한국수자원공사",
+      "type": "공기업",
+      "date": "2026-12-02",
+      "title": "한국수자원공사, 새로운 물의 시대 해법 찾는다 ‘202...",
+      "url": "https://www.kwater.or.kr/news/repoView.do?seq=141227&brdId=KO26&orderByField=&orderByDirection=&s_mid=36",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kwater.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국수력원자력",
+      "type": "공기업",
+      "date": "2026-12-02",
+      "title": "--> 보도 한국수력원자력-현대제철, 탄소 포집·활용에 '맞손' 한국수력원자력-현대제철, 탄소 포집·활용에 '맞손' 기술 공동개발 및 청정 수소 생산분야 협력 - 한국수력원자력(사장 김회천, 이하 한수원)과 현대제철(대표이사 이보룡)이 탄소중립 실현을 위해 이산화탄소 포집·활용 기술 개발과 저탄소 에너지 사업모델 발굴에 협력한다. 양사는 1일 현대제철 당진제철소 연구소에서 ‘씨씨유에스(CCUS) 및 저탄소 에너지 사업모델 개발을 위... 작성일 : 2026-12-02",
+      "url": "https://www.khnp.co.kr/main/selectBbsNttView.do?key=2289&bbsNo=71&nttNo=78067&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khnp.co.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국장학재단",
+      "type": "준정부기관",
+      "date": "2026-12-02",
+      "title": "[보도자료] 2027년 1학기 국가장학금 1차 신청 개시 2026.12.2.",
+      "url": "https://www.kosaf.go.kr/ko/info.do?mode=view&searchStr=&searchType=&page=1&ctgrId1=&ctgrId2=&seqNo=21553&pg=press01_02",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kosaf.go.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "건강보험심사평가원",
+      "type": "준정부기관",
+      "date": "2026-12-02",
+      "title": "인플루엔자 예방접종 전, 심평원 누리집에서 비용 확인하세요!",
+      "url": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=11995&pageIndex=1&pageIndex2=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "hira.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국산림복지진흥원",
+      "type": "준정부기관",
+      "date": "2026-12-02",
+      "title": "산림복지진흥원·대전평생교육진흥원, 대전시민 대상 산림분야 평생교육 활성화 업무협약",
+      "url": "https://www.fowi.or.kr/user/bbs/bbsView.do?bbsManageId=23&bbsId=9393",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "fowi.or.kr",
+      "tags": [
+        "보도자료",
+        "교육",
+        "협약"
+      ]
+    },
+    {
+      "agency": "한국장애인고용공단",
+      "type": "준정부기관",
+      "date": "2026-12-02",
+      "title": "한국장애인고용공단, ‘AI 윤리준수기관 확인마크’ 획득",
+      "url": "https://www.kead.or.kr/bbs/bodo/bbsView.do?menuId=MENU0893&bbsCnId=217991",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kead.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국관광공사",
+      "type": "준정부기관",
+      "date": "2026-12-02",
+      "title": "한국관광공사, 2026 대한민국광고대상 대상 수상",
+      "url": "https://knto.or.kr/pressRelease/550970?srchCtgry=&srchStdg=&fieldTy=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "knto.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
       "agency": "한국장학재단",
       "type": "준정부기관",
       "date": "2026-12-01",
@@ -495,6 +581,261 @@
       "url": "https://www.kead.or.kr/bbs/bodo/bbsView.do?menuId=MENU0893&bbsCnId=217942",
       "source": "기관 공식 보도자료 게시판",
       "officialDomain": "kead.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국수자원공사",
+      "type": "공기업",
+      "date": "2026-12-01",
+      "title": "낙동강 고도정수처리 활성탄 국가비축기지 개소식 개최",
+      "url": "https://www.kwater.or.kr/news/repoView.do?seq=141226&brdId=KO26&orderByField=&orderByDirection=&s_mid=36",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kwater.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국수자원공사",
+      "type": "공기업",
+      "date": "2026-12-01",
+      "title": "한국수자원공사, 지역상생·나눔 실천으로 정부·민간 포상...",
+      "url": "https://www.kwater.or.kr/news/repoView.do?seq=141224&brdId=KO26&orderByField=&orderByDirection=&s_mid=36",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kwater.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국수력원자력",
+      "type": "공기업",
+      "date": "2026-12-01",
+      "title": "--> 보도 한국수력원자력, 협력사와 함께 원전 정비 품질 한 단계 높인다 한국수력원자력, 협력사와 함께 원전 정비 품질 한 단계 높인다 - 발전사 최초 절차서 품질 및 절차 준수 우수 협력사 포상 - 한국수력원자력(사장 김회천, 이하 한수원)이 1일 한수원 본사에서 원전 정비 품질 향상에 기여한 우수 협력사들을 포상하고, 그간 현장에서 정비 품질 향상과 작업 절차 준수를 위해 노력해 온 협력사 관계자들을 격려했다. 이번 행사는 원자력발전소에 상주하는 9개 협력사, 32개 ... 작성일 : 2026-12-01",
+      "url": "https://www.khnp.co.kr/main/selectBbsNttView.do?key=2289&bbsNo=71&nttNo=78017&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khnp.co.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국남동발전",
+      "type": "공기업",
+      "date": "2026-12-01",
+      "title": "(12.01) KOEN 한국남동발전, ‘2026 벤처창업진흥 유공’ 중소...",
+      "url": "https://www.koenergy.kr/kosep/fr/bo/board/view.do?menuCd=FN030905&ntcobSeq=64273",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "koenergy.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국남동발전",
+      "type": "공기업",
+      "date": "2026-12-01",
+      "title": "(11.27) KOEN 한국남동발전, 감사실 내부통제경영대상에서 거버넌스...",
+      "url": "https://www.koenergy.kr/kosep/fr/bo/board/view.do?menuCd=FN030905&ntcobSeq=64272",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "koenergy.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "국민건강보험공단",
+      "type": "준정부기관",
+      "date": "2026-12-01",
+      "title": "국민건강보험공단, 강원지역 인재 양성을 위한 ‘푸른등대 장학증서’ 수여식 개최",
+      "url": "https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11015477&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "nhis.or.kr",
+      "tags": [
+        "보도자료",
+        "인재"
+      ]
+    },
+    {
+      "agency": "한국장학재단",
+      "type": "준정부기관",
+      "date": "2026-12-01",
+      "title": "[보도자료] 한국장학재단, 2027~2031년 중장기 경영전략 노사 공동선포 2026.12.1.",
+      "url": "https://www.kosaf.go.kr/ko/info.do?mode=view&searchStr=&searchType=&page=1&ctgrId1=&ctgrId2=&seqNo=21543&pg=press01_02",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kosaf.go.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국자산관리공사",
+      "type": "준정부기관",
+      "date": "2026-12-01",
+      "title": "캠코, 성평등 조직문화 조성 성과로 ‘성평등가족부 장관 표창’ 수상",
+      "url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29523&mId=0701030000&ptIdx=282",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kamco.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국자산관리공사",
+      "type": "준정부기관",
+      "date": "2026-12-01",
+      "title": "캠코, 감사자문위원회 개최... 외부 전문가 참여로 감사 품질 높인다",
+      "url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29522&mId=0701030000&ptIdx=282",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kamco.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "대한무역투자진흥공사",
+      "type": "준정부기관",
+      "date": "2026-12-01",
+      "title": "지역·청년 혁신기업, 일본 대기업과 혁신기술·사업 협력 코트라, 아시아 최대 ...",
+      "url": "https://www.kotra.or.kr/module/ntt/unity/selectNttDetailAjax.do?siteSeq=20000002134&bbsSeq=20000026822&pageIndex=1&menuSeq=41000022002&pageMode=B&sitecntntsSeq=20000004864&tabTyCode=dataManage&mngrAt=N&nttSeq=29777",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kotra.or.kr",
+      "tags": [
+        "보도자료",
+        "청년"
+      ]
+    },
+    {
+      "agency": "한국전기안전공사",
+      "type": "준정부기관",
+      "date": "2026-12-01",
+      "title": "한국전기안전공사, 에너지고속도로 신속 검사 지원 나서",
+      "url": "https://www.kesco.or.kr/bbs/selectBbs.do?bbs_code=MKB00002&bbs_seq=172278&currentPage=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kesco.or.kr",
+      "tags": [
+        "보도자료",
+        "안전"
+      ]
+    },
+    {
+      "agency": "공무원연금공단",
+      "type": "준정부기관",
+      "date": "2026-12-01",
+      "title": "공무원연금공단, 공무원 가족 대상 ‘꿈 찾기’ 직업체험 프로그램 운영",
+      "url": "https://www.geps.or.kr/notiCommunication_news/44032?curPage=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "geps.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국산림복지진흥원",
+      "type": "준정부기관",
+      "date": "2026-12-01",
+      "title": "우수자원봉사자 자원봉사주간 산림복지시설 이용료 최대 30% 할인",
+      "url": "https://www.fowi.or.kr/user/bbs/bbsView.do?bbsManageId=23&bbsId=9386",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "fowi.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국산림복지진흥원",
+      "type": "준정부기관",
+      "date": "2026-12-01",
+      "title": "“숲의 치유, 산림치유음식으로” 산림복지진흥원, 2026 산림치유음식 확산 사업 성과공유회 개최",
+      "url": "https://www.fowi.or.kr/user/bbs/bbsView.do?bbsManageId=23&bbsId=9385",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "fowi.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국산림복지진흥원",
+      "type": "준정부기관",
+      "date": "2026-12-01",
+      "title": "개원 10주년 “산림복지의 미래 국민과 함께한다”",
+      "url": "https://www.fowi.or.kr/user/bbs/bbsView.do?bbsManageId=23&bbsId=9384",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "fowi.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국산림복지진흥원",
+      "type": "준정부기관",
+      "date": "2026-12-01",
+      "title": "‘2026 대한민국 커뮤니케이션 대상’서 문화체육관광부장관상 수상",
+      "url": "https://www.fowi.or.kr/user/bbs/bbsView.do?bbsManageId=23&bbsId=9383",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "fowi.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국산림복지진흥원",
+      "type": "준정부기관",
+      "date": "2026-12-01",
+      "title": "노사 상생·협력 워크숍",
+      "url": "https://www.fowi.or.kr/user/bbs/bbsView.do?bbsManageId=23&bbsId=9382",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "fowi.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국산림복지진흥원",
+      "type": "준정부기관",
+      "date": "2026-12-01",
+      "title": "'숲에서 배우는 평화, 가족이 함께 만드는 통일' 행사 개최",
+      "url": "https://www.fowi.or.kr/user/bbs/bbsView.do?bbsManageId=23&bbsId=9381",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "fowi.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국장애인고용공단",
+      "type": "준정부기관",
+      "date": "2026-12-01",
+      "title": "함께 여는 내일(My Job) 2026 장애인고용안정 Festa 개최",
+      "url": "https://www.kead.or.kr/bbs/bodo/bbsView.do?menuId=MENU0893&bbsCnId=217967",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kead.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국관광공사",
+      "type": "준정부기관",
+      "date": "2026-12-01",
+      "title": "당신의 시선으로 그린 대한민국 여행지도, 사진으로 펼친다",
+      "url": "https://knto.or.kr/pressRelease/550969?srchCtgry=&srchStdg=&fieldTy=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "knto.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국관광공사",
+      "type": "준정부기관",
+      "date": "2026-12-01",
+      "title": "같은 한국, 다른 여행… 데이터로 그린 외국인 관광객 소비 여정",
+      "url": "https://knto.or.kr/pressRelease/550968?srchCtgry=&srchStdg=&fieldTy=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "knto.or.kr",
       "tags": [
         "보도자료"
       ]
@@ -1762,6 +2103,30 @@
       ]
     },
     {
+      "agency": "한국철도공사",
+      "type": "공기업",
+      "date": "2026-11-25",
+      "title": "--> 코레일·철도학회, ‘미래 철도 학술세미나’ 개최",
+      "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=4EYZJSr6HCpELDEWibe8n8PIaDz4uU7Qe9PJCYla4seQtQr0jLPWo0JVTCKauaBv?key=911&bbsNo=199&nttNo=27604&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "korail.com",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한전KPS",
+      "type": "공기업",
+      "date": "2026-11-25",
+      "title": "한전KPS, 국제품질분임조대회 4년 연속 금상 2026-11-25",
+      "url": "https://www.kps.co.kr/web/Board/48207/detailView.do?pageIndex=1&menu=2468",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kps.co.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
       "agency": "한국수자원공사",
       "type": "공기업",
       "date": "2026-11-24",
@@ -2080,6 +2445,18 @@
       "tags": [
         "보도자료",
         "안전"
+      ]
+    },
+    {
+      "agency": "한국철도공사",
+      "type": "공기업",
+      "date": "2026-11-24",
+      "title": "--> “무궁화꽃이 피었습니다”…코레일, 새 단장 무궁화호 첫 운행 현장점검",
+      "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=4EYZJSr6HCpELDEWibe8n8PIaDz4uU7Qe9PJCYla4seQtQr0jLPWo0JVTCKauaBv?key=911&bbsNo=199&nttNo=27603&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "korail.com",
+      "tags": [
+        "보도자료"
       ]
     },
     {

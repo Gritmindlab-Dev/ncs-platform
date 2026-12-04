@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-04T08:02:43.584837+00:00",
+  "generatedAt": "2026-12-04T20:58:17.515227+00:00",
   "source": "verified official press-release boards only",
   "configuredAgencyCount": 35,
   "totalAgencyCount": 91,
-  "successfulAgencyCount": 19,
-  "itemCount": 1891,
+  "successfulAgencyCount": 18,
+  "itemCount": 1892,
   "health": [
     {
       "agency": "한국전력공사",
@@ -33,8 +33,8 @@
     },
     {
       "agency": "주택도시보증공사",
-      "status": "ok",
-      "itemCount": 10
+      "status": "error",
+      "message": "게시판 구조에서 항목을 찾지 못함 (규칙 재확인 필요)"
     },
     {
       "agency": "인천국제공항공사",
@@ -689,6 +689,18 @@
       "url": "https://www.knoc.co.kr/sub11/sub11_1.jsp?page=1&num=1015&mode=view&field=&text=&bid=NEWS&ses=USERSESSION&psize=12",
       "source": "기관 공식 보도자료 게시판",
       "officialDomain": "knoc.co.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국자산관리공사",
+      "type": "준정부기관",
+      "date": "2026-12-04",
+      "title": "캠코, 4,172억원 규모 압류재산 1,392건 공매",
+      "url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29533&mId=0701030000&ptIdx=282",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kamco.or.kr",
       "tags": [
         "보도자료"
       ]

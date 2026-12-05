@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-04T20:58:17.515227+00:00",
+  "generatedAt": "2026-12-05T07:57:20.250008+00:00",
   "source": "verified official press-release boards only",
   "configuredAgencyCount": 35,
   "totalAgencyCount": 91,
-  "successfulAgencyCount": 18,
+  "successfulAgencyCount": 17,
   "itemCount": 1892,
   "health": [
     {
@@ -114,7 +114,7 @@
     {
       "agency": "신용보증기금",
       "status": "error",
-      "message": "게시판 구조에서 항목을 찾지 못함 (규칙 재확인 필요)"
+      "message": "GET 실패: HTTP Error 404: Not Found"
     },
     {
       "agency": "기술보증기금",
@@ -128,8 +128,8 @@
     },
     {
       "agency": "한국자산관리공사",
-      "status": "ok",
-      "itemCount": 10
+      "status": "error",
+      "message": "GET 실패: <urlopen error timed out>"
     },
     {
       "agency": "한국가스안전공사",

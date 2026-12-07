@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-06T20:39:47.833840+00:00",
+  "generatedAt": "2026-12-07T08:23:24.816254+00:00",
   "source": "verified official press-release boards only",
   "configuredAgencyCount": 35,
   "totalAgencyCount": 91,
-  "successfulAgencyCount": 19,
-  "itemCount": 1893,
+  "successfulAgencyCount": 17,
+  "itemCount": 1907,
   "health": [
     {
       "agency": "한국전력공사",
@@ -118,8 +118,8 @@
     },
     {
       "agency": "기술보증기금",
-      "status": "ok",
-      "itemCount": 10
+      "status": "error",
+      "message": "GET 실패: <urlopen error timed out>"
     },
     {
       "agency": "예금보험공사",
@@ -143,8 +143,8 @@
     },
     {
       "agency": "대한무역투자진흥공사",
-      "status": "ok",
-      "itemCount": 10
+      "status": "error",
+      "message": "게시판 구조에서 항목을 찾지 못함 (규칙 재확인 필요)"
     },
     {
       "agency": "한국농수산식품유통공사",
@@ -463,6 +463,152 @@
     }
   ],
   "items": [
+    {
+      "agency": "한국수자원공사",
+      "type": "공기업",
+      "date": "2026-12-07",
+      "title": "양승조 한국수자원공사 사장, “호남권 첨단산업 도약과 ...",
+      "url": "https://www.kwater.or.kr/news/repoView.do?seq=141249&brdId=KO26&orderByField=&orderByDirection=&s_mid=36",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kwater.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국철도공사",
+      "type": "공기업",
+      "date": "2026-12-07",
+      "title": "--> 코레일, 베트남에 ‘K-철도’ 운영 경험 전수 새글",
+      "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=b5AZOr4qiaSwVI1EjPKMzqq0axk1QkCjOfvKifa4VH0Gf5ifjjyF577apAt9jFk8?key=911&bbsNo=199&nttNo=27659&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "korail.com",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "주택도시보증공사",
+      "type": "공기업",
+      "date": "2026-12-07",
+      "title": "주택도시보증공사, 기후 위기 대비 취약계층의 주거환경 개선과 건강증진을 ...",
+      "url": "https://www.khug.or.kr/hug/web/cs/no/csno000006.jsp?id=45&mode=S&currentPage=1&articleId=38800&t_title=게시물 읽기 (주택도시보증공사, 기후 위기 대비 취약계층의 주거환경 개선과 건강증진을 위한 3자 업무협약 체결)",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khug.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국남동발전",
+      "type": "공기업",
+      "date": "2026-12-07",
+      "title": "(12.07) KOEN 한국남동발전, 미래 경쟁력 이끌 신입사원 37명 ...",
+      "url": "https://www.koenergy.kr/kosep/fr/bo/board/view.do?menuCd=FN030905&ntcobSeq=64282",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "koenergy.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국남동발전",
+      "type": "공기업",
+      "date": "2026-12-07",
+      "title": "(12.04) KOEN 한국남동발전, ‘복수기 튜브세정 자동화 기술’로 ...",
+      "url": "https://www.koenergy.kr/kosep/fr/bo/board/view.do?menuCd=FN030905&ntcobSeq=64281",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "koenergy.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국남동발전",
+      "type": "공기업",
+      "date": "2026-12-07",
+      "title": "(12.04) KOEN 한국남동발전, ‘대한민국 고용진흥대상’ 고용노동부...",
+      "url": "https://www.koenergy.kr/kosep/fr/bo/board/view.do?menuCd=FN030905&ntcobSeq=64280",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "koenergy.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "국민건강보험공단",
+      "type": "준정부기관",
+      "date": "2026-12-07",
+      "title": "국민건강보험공단, ‘인공지능 윤리 준수기관’ 인증 마크 획득",
+      "url": "https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11015734&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "nhis.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "국민건강보험공단",
+      "type": "준정부기관",
+      "date": "2026-12-07",
+      "title": "국민건강보험공단 ‘국보’ 공익캠페인, 대외 수상 성과 빛나",
+      "url": "https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11015730&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "nhis.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국장학재단",
+      "type": "준정부기관",
+      "date": "2026-12-07",
+      "title": "[보도자료] 한국장학재단 서울청년창업센터 입주기업 예로원, 음식의 모양을 그대로 되살린 연하식 ‘보들찬’으로 홍콩 수출 추진 2026.12.7.",
+      "url": "https://www.kosaf.go.kr/ko/info.do?mode=view&searchStr=&searchType=&page=1&ctgrId1=&ctgrId2=&seqNo=21566&pg=press01_02",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kosaf.go.kr",
+      "tags": [
+        "보도자료",
+        "청년"
+      ]
+    },
+    {
+      "agency": "한국자산관리공사",
+      "type": "준정부기관",
+      "date": "2026-12-07",
+      "title": "캠코, 2025년 ESG경영이행보고서 ‘2026 LACP 스포트라이트 어워즈’ 플래티넘 수상 새 글",
+      "url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29535&mId=0701030000&ptIdx=282",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kamco.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국전기안전공사",
+      "type": "준정부기관",
+      "date": "2026-12-07",
+      "title": "전기안전공사‘공공브랜드 대상’최우상…홍보분야 3관왕",
+      "url": "https://www.kesco.or.kr/bbs/selectBbs.do?bbs_code=MKB00002&bbs_seq=172313&currentPage=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kesco.or.kr",
+      "tags": [
+        "보도자료",
+        "안전"
+      ]
+    },
+    {
+      "agency": "한국산림복지진흥원",
+      "type": "준정부기관",
+      "date": "2026-12-07",
+      "title": "한국산림복지진흥원, 인공지능 경영시스템 국제표준(ISO,IEC 42001) 인증 획득",
+      "url": "https://www.fowi.or.kr/user/bbs/bbsView.do?bbsManageId=23&bbsId=9403",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "fowi.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
     {
       "agency": "한국수자원공사",
       "type": "공기업",
@@ -2910,6 +3056,19 @@
       ]
     },
     {
+      "agency": "한국전기안전공사",
+      "type": "준정부기관",
+      "date": "2026-11-25",
+      "title": "한국전기안전공사, 154킬로와트(kV) 초고압 변전 실습설비 준공",
+      "url": "https://www.kesco.or.kr/bbs/selectBbs.do?bbs_code=MKB00002&bbs_seq=172243&currentPage=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kesco.or.kr",
+      "tags": [
+        "보도자료",
+        "안전"
+      ]
+    },
+    {
       "agency": "한국수자원공사",
       "type": "공기업",
       "date": "2026-11-24",
@@ -3240,6 +3399,19 @@
       "officialDomain": "korail.com",
       "tags": [
         "보도자료"
+      ]
+    },
+    {
+      "agency": "한국전기안전공사",
+      "type": "준정부기관",
+      "date": "2026-11-24",
+      "title": "한국전기안전공사 ‘2026 올해의 사회 관계망’유튜브 대상",
+      "url": "https://www.kesco.or.kr/bbs/selectBbs.do?bbs_code=MKB00002&bbs_seq=172238&currentPage=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kesco.or.kr",
+      "tags": [
+        "보도자료",
+        "안전"
       ]
     },
     {

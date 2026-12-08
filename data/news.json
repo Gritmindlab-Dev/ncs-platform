@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-08T02:07:26.314655+00:00",
+  "generatedAt": "2026-12-08T18:37:34.107744+00:00",
   "source": "verified official press-release boards only",
   "configuredAgencyCount": 35,
   "totalAgencyCount": 91,
-  "successfulAgencyCount": 19,
-  "itemCount": 1929,
+  "successfulAgencyCount": 18,
+  "itemCount": 1938,
   "health": [
     {
       "agency": "한국전력공사",
@@ -118,8 +118,8 @@
     },
     {
       "agency": "기술보증기금",
-      "status": "ok",
-      "itemCount": 10
+      "status": "error",
+      "message": "GET 실패: <urlopen error timed out>"
     },
     {
       "agency": "예금보험공사",
@@ -144,7 +144,7 @@
     {
       "agency": "대한무역투자진흥공사",
       "status": "ok",
-      "itemCount": 9
+      "itemCount": 10
     },
     {
       "agency": "한국농수산식품유통공사",
@@ -522,6 +522,103 @@
       "officialDomain": "kosaf.go.kr",
       "tags": [
         "보도자료"
+      ]
+    },
+    {
+      "agency": "한국철도공사",
+      "type": "공기업",
+      "date": "2026-12-08",
+      "title": "--> 코레일, 외국인 이용객 대피를 위한 비상대응훈련 새글",
+      "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=GdO8b3jJCGIwFyd5rso1hMzzDIrpMMRag2ZZwvlpfaBCbfgBjQiftgIEFCColStP?key=911&bbsNo=199&nttNo=27663&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "korail.com",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국장학재단",
+      "type": "준정부기관",
+      "date": "2026-12-08",
+      "title": "[보도자료] 한국장학재단, 노사·감사가 함께 내부통제 강화 공동선언 2026.12.8.",
+      "url": "https://www.kosaf.go.kr/ko/info.do?mode=view&searchStr=&searchType=&page=1&ctgrId1=&ctgrId2=&seqNo=21568&pg=press01_02",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kosaf.go.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국자산관리공사",
+      "type": "준정부기관",
+      "date": "2026-12-08",
+      "title": "캠코, 민관 협력 선박금융 성과로 「2026 한국의 경영대상」 수상",
+      "url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29549&mId=0701030000&ptIdx=282",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kamco.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국자산관리공사",
+      "type": "준정부기관",
+      "date": "2026-12-08",
+      "title": "캠코, 아동복지시설 부산 동산원 식당·휴게공간 개선 지원",
+      "url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29548&mId=0701030000&ptIdx=282",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kamco.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "대한무역투자진흥공사",
+      "type": "준정부기관",
+      "date": "2026-12-08",
+      "title": "60주년 맞는 미국 소비자전자전(CES) 2027 미리보기, 화두는 ‘현장 속...",
+      "url": "https://www.kotra.or.kr/module/ntt/unity/selectNttDetailAjax.do?siteSeq=20000002134&bbsSeq=20000026822&pageIndex=1&menuSeq=41000022002&pageMode=B&sitecntntsSeq=20000004864&tabTyCode=dataManage&mngrAt=N&nttSeq=29800",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kotra.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "대한무역투자진흥공사",
+      "type": "준정부기관",
+      "date": "2026-12-08",
+      "title": "코트라, 수출 물류의 ‘든든한 버팀목’ 역할 확충 해외공동물류센터 이용, 원스...",
+      "url": "https://www.kotra.or.kr/module/ntt/unity/selectNttDetailAjax.do?siteSeq=20000002134&bbsSeq=20000026822&pageIndex=1&menuSeq=41000022002&pageMode=B&sitecntntsSeq=20000004864&tabTyCode=dataManage&mngrAt=N&nttSeq=29799",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kotra.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "대한무역투자진흥공사",
+      "type": "준정부기관",
+      "date": "2026-12-08",
+      "title": "\"코트라 과장입니다\"...대리구매 사기 주의보【엠바고없이】",
+      "url": "https://www.kotra.or.kr/module/ntt/unity/selectNttDetailAjax.do?siteSeq=20000002134&bbsSeq=20000026822&pageIndex=1&menuSeq=41000022002&pageMode=B&sitecntntsSeq=20000004864&tabTyCode=dataManage&mngrAt=N&nttSeq=29798",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kotra.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "건강보험심사평가원",
+      "type": "준정부기관",
+      "date": "2026-12-08",
+      "title": "심평원-한국보건산업진흥원, 보건의료 데이터·인공지능(AI) 분야 업무협약 체결",
+      "url": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=11999&pageIndex=1&pageIndex2=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "hira.or.kr",
+      "tags": [
+        "보도자료",
+        "협약"
       ]
     },
     {
@@ -1552,6 +1649,19 @@
       "type": "공기업",
       "date": "2026-12-02",
       "title": "한전KPS, 재무․안전․노사 현안 비상대응 돌입 새 글 2026-12-02",
+      "url": "https://www.kps.co.kr/web/Board/48525/detailView.do?pageIndex=1&menu=2468",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kps.co.kr",
+      "tags": [
+        "보도자료",
+        "안전"
+      ]
+    },
+    {
+      "agency": "한전KPS",
+      "type": "공기업",
+      "date": "2026-12-02",
+      "title": "한전KPS, 재무․안전․노사 현안 비상대응 돌입 2026-12-02",
       "url": "https://www.kps.co.kr/web/Board/48525/detailView.do?pageIndex=1&menu=2468",
       "source": "기관 공식 보도자료 게시판",
       "officialDomain": "kps.co.kr",

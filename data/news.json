@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-08T18:37:34.107744+00:00",
+  "generatedAt": "2026-12-09T11:32:39.238583+00:00",
   "source": "verified official press-release boards only",
   "configuredAgencyCount": 35,
   "totalAgencyCount": 91,
-  "successfulAgencyCount": 18,
-  "itemCount": 1938,
+  "successfulAgencyCount": 19,
+  "itemCount": 1960,
   "health": [
     {
       "agency": "한국전력공사",
@@ -118,8 +118,8 @@
     },
     {
       "agency": "기술보증기금",
-      "status": "error",
-      "message": "GET 실패: <urlopen error timed out>"
+      "status": "ok",
+      "itemCount": 10
     },
     {
       "agency": "예금보험공사",
@@ -144,7 +144,7 @@
     {
       "agency": "대한무역투자진흥공사",
       "status": "ok",
-      "itemCount": 10
+      "itemCount": 7
     },
     {
       "agency": "한국농수산식품유통공사",
@@ -464,6 +464,250 @@
   ],
   "items": [
     {
+      "agency": "한국수자원공사",
+      "type": "공기업",
+      "date": "2026-12-09",
+      "title": "한국수자원공사 AI·디지털트윈 물관리, 일본 방재 현장...",
+      "url": "https://www.kwater.or.kr/news/repoView.do?seq=141262&brdId=KO26&orderByField=&orderByDirection=&s_mid=36",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kwater.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국수자원공사",
+      "type": "공기업",
+      "date": "2026-12-09",
+      "title": "한국수자원공사, 누수 줄인 효과 온실가스 감축량으로 산...",
+      "url": "https://www.kwater.or.kr/news/repoView.do?seq=141257&brdId=KO26&orderByField=&orderByDirection=&s_mid=36",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kwater.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국철도공사",
+      "type": "공기업",
+      "date": "2026-12-09",
+      "title": "--> 코레일, 철도노조 파업 대비 비상수송체계 돌입 새글",
+      "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=h3neT330tiGyIC58mmble0e9KRx0Affs9KeLfaaz7y127c0ejoMr8swpYzNB2f16?key=911&bbsNo=199&nttNo=27672&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "korail.com",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국수력원자력",
+      "type": "공기업",
+      "date": "2026-12-09",
+      "title": "--> 보도 한국수력원자력, 신한울 1,2호기 운전지원시스템 구축 완료 한국수력원자력, 신한울 1,2호기 운전지원시스템 구축 완료 - 발전소 실시간 감시로 운전원 업무 효율？원전 안전성 향상 - 한국수력원자력(사장 김회천, 이하 한수원)이 신한울 1,2호기를 대상으로 발전소 운전 상태를 실시간으로 감시하고 원전 운전원의 판단과 조치를 지원하는 운영기술지침서 운전지원시스템(TOSS, Technical specifications Operator Support System) 구축을 완료하고, 9일 신한울 ... 작성일 : 2026-12-09",
+      "url": "https://www.khnp.co.kr/main/selectBbsNttView.do?key=2289&bbsNo=71&nttNo=78186&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khnp.co.kr",
+      "tags": [
+        "보도자료",
+        "안전"
+      ]
+    },
+    {
+      "agency": "한국수력원자력",
+      "type": "공기업",
+      "date": "2026-12-09",
+      "title": "--> 보도 한국수력원자력,‘체코 원전 사업 팀코리아 CEO 간담회’개최 한국수력원자력, ‘체코 원전 사업 팀코리아 CEO 간담회’ 개최 - 두코바니 원전 사업 성공을 위한 원전 공기업 간 결속 및 협력 강화 - 한국수력원자력(사장 김회천, 이하 한수원)이 8일 한수원 방사선보건원에서 ‘체코 원전 사업 팀코리아 CEO 간담회’를 개최하고, 두코바니 신규 원전 사업의 성공적인 이행을 위한 협력 방안을 논의했다. 이날 간담회에는 한수원을 비롯해 ... 작성일 : 2026-12-09",
+      "url": "https://www.khnp.co.kr/main/selectBbsNttView.do?key=2289&bbsNo=71&nttNo=78205&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khnp.co.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국남동발전",
+      "type": "공기업",
+      "date": "2026-12-09",
+      "title": "(12.09) KOEN 한국남동발전, ‘경남형 노인일자리’로 에너지복지 ...",
+      "url": "https://www.koenergy.kr/kosep/fr/bo/board/view.do?menuCd=FN030905&ntcobSeq=64287",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "koenergy.kr",
+      "tags": [
+        "보도자료",
+        "일자리"
+      ]
+    },
+    {
+      "agency": "한국남동발전",
+      "type": "공기업",
+      "date": "2026-12-09",
+      "title": "(12.09) KOEN 한국남동발전, 발전5사 최초 연구소기업 2곳 출범",
+      "url": "https://www.koenergy.kr/kosep/fr/bo/board/view.do?menuCd=FN030905&ntcobSeq=64286",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "koenergy.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "국민건강보험공단",
+      "type": "준정부기관",
+      "date": "2026-12-09",
+      "title": "국민건강보험공단, 위기의 순간 빛난 신속한 대처 … 안전보건 우수사례 선정",
+      "url": "https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11015826&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "nhis.or.kr",
+      "tags": [
+        "보도자료",
+        "안전"
+      ]
+    },
+    {
+      "agency": "국민건강보험공단",
+      "type": "준정부기관",
+      "date": "2026-12-09",
+      "title": "국민건강보험공단, 부당청구 장기요양기관 신고인에 최대 포상금 2억 원 지급",
+      "url": "https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11015824&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "nhis.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국장학재단",
+      "type": "준정부기관",
+      "date": "2026-12-09",
+      "title": "[보도자료] 한국장학재단 부산청년창업센터 입주기업 ㈜엠바스, 'AiApp'으로 한국표준협회 '인공지능+(AI+)' 인증 획득 2026.12.09.",
+      "url": "https://www.kosaf.go.kr/ko/info.do?mode=view&searchStr=&searchType=&page=1&ctgrId1=&ctgrId2=&seqNo=21569&pg=press01_02",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kosaf.go.kr",
+      "tags": [
+        "보도자료",
+        "청년"
+      ]
+    },
+    {
+      "agency": "예금보험공사",
+      "type": "기타공공기관",
+      "date": "2026-12-09",
+      "title": "예금보험공사, 보훈가족을 위한 따뜻한 나눔 13년째 이어가",
+      "url": "https://www.kdic.or.kr/di/medi/selectPbcrBbsDtl.do?bbsSeCd=bodo&cdVl=bodo&pstNo=60429",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kdic.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국자산관리공사",
+      "type": "준정부기관",
+      "date": "2026-12-09",
+      "title": "캠코, ‘코로나 피해 소상공인 특별채무조정 프로그램’ 대국민 명칭 공모 새 글",
+      "url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29554&mId=0701030000&ptIdx=282",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kamco.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "건강보험심사평가원",
+      "type": "준정부기관",
+      "date": "2026-12-09",
+      "title": "심평원, 인공지능(AI) 시대 인권보호를 위한 노사 공동선언",
+      "url": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=12002&pageIndex=1&pageIndex2=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "hira.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "건강보험심사평가원",
+      "type": "준정부기관",
+      "date": "2026-12-09",
+      "title": "심평원, 「2026년 대한민국 디지털광고대상」 대상, 우수상 2개 부문 수상 쾌거",
+      "url": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=12001&pageIndex=1&pageIndex2=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "hira.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "건강보험심사평가원",
+      "type": "준정부기관",
+      "date": "2026-12-09",
+      "title": "심평원, ‘2026년 진료협력 우수사례 공모전’ 시상식 개최",
+      "url": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=12000&pageIndex=1&pageIndex2=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "hira.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "공무원연금공단",
+      "type": "준정부기관",
+      "date": "2026-12-09",
+      "title": "공무원연금공단, 찾아가는 원데이클래스 ‘공무원 취미과정’ 성료... 3,394명 참여",
+      "url": "https://www.geps.or.kr/notiCommunication_news/44178?curPage=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "geps.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국산림복지진흥원",
+      "type": "준정부기관",
+      "date": "2026-12-09",
+      "title": "2026 대국민 ESG 아이디어 공모전 개최",
+      "url": "https://www.fowi.or.kr/user/bbs/bbsView.do?bbsManageId=23&bbsId=9412",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "fowi.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국산림복지진흥원",
+      "type": "준정부기관",
+      "date": "2026-12-09",
+      "title": "내년도 산림복지서비스이용권, 내달 7일까지 신청",
+      "url": "https://www.fowi.or.kr/user/bbs/bbsView.do?bbsManageId=23&bbsId=9411",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "fowi.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국장애인고용공단",
+      "type": "준정부기관",
+      "date": "2026-12-09",
+      "title": "한국장애인고용공단, 공공기관 윤리·인권 협의체 참여로 협력 기반 강화",
+      "url": "https://www.kead.or.kr/bbs/bodo/bbsView.do?menuId=MENU0893&bbsCnId=218162",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kead.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국석유공사",
+      "type": "공기업",
+      "date": "2026-12-09",
+      "title": "[보도자료] 한국석유공사, 2026년 재난관리평가 우수..",
+      "url": "https://www.knoc.co.kr/sub11/sub11_1.jsp?page=1&num=1016&mode=view&field=&text=&bid=NEWS&ses=USERSESSION&psize=12",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "knoc.co.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
       "agency": "한국철도공사",
       "type": "공기업",
       "date": "2026-12-08",
@@ -619,6 +863,18 @@
       "tags": [
         "보도자료",
         "협약"
+      ]
+    },
+    {
+      "agency": "한국수력원자력",
+      "type": "공기업",
+      "date": "2026-12-08",
+      "title": "--> 설명 대한경제(2026.12.08.)의 보도와 관련한 설명자료 대한경제(2026.12.08.)의 아래 보도와 관련하여 설명 드립니다. - [단독]① 「체코 건설협회장 “현지화 60% 달성하려면 시공 참여 필수”」 - [단독]② [인터뷰] 「노우자 체코 건설협회장 “관리 주체로 두코바니 참여 원해”」 - [단독]③ 체코 건설협회장 “대우만 믿고 선비용 투입”...“누가 보전하나&rdquo... 작성일 : 2026-12-09",
+      "url": "https://www.khnp.co.kr/main/selectBbsNttView.do?key=2289&bbsNo=71&nttNo=78207&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khnp.co.kr",
+      "tags": [
+        "보도자료"
       ]
     },
     {
@@ -1668,6 +1924,18 @@
       "tags": [
         "보도자료",
         "안전"
+      ]
+    },
+    {
+      "agency": "한국철도공사",
+      "type": "공기업",
+      "date": "2026-12-02",
+      "title": "--> 코레일, ‘모두의 AI’에서 열차 승차권 예매 서비스 제공",
+      "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=h3neT330tiGyIC58mmble0e9KRx0Affs9KeLfaaz7y127c0ejoMr8swpYzNB2f16?key=911&bbsNo=199&nttNo=27642&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "korail.com",
+      "tags": [
+        "보도자료"
       ]
     },
     {

@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-09T11:32:39.238583+00:00",
+  "generatedAt": "2026-12-10T03:11:18.567223+00:00",
   "source": "verified official press-release boards only",
   "configuredAgencyCount": 35,
   "totalAgencyCount": 91,
-  "successfulAgencyCount": 19,
-  "itemCount": 1960,
+  "successfulAgencyCount": 18,
+  "itemCount": 1973,
   "health": [
     {
       "agency": "한국전력공사",
@@ -118,8 +118,8 @@
     },
     {
       "agency": "기술보증기금",
-      "status": "ok",
-      "itemCount": 10
+      "status": "error",
+      "message": "GET 실패: <urlopen error timed out>"
     },
     {
       "agency": "예금보험공사",
@@ -144,7 +144,7 @@
     {
       "agency": "대한무역투자진흥공사",
       "status": "ok",
-      "itemCount": 7
+      "itemCount": 10
     },
     {
       "agency": "한국농수산식품유통공사",
@@ -464,6 +464,104 @@
   ],
   "items": [
     {
+      "agency": "한국철도공사",
+      "type": "공기업",
+      "date": "2026-12-10",
+      "title": "--> 코레일 노사, 임금·단체협약 잠정 합의…10일 열차 정상 운행 새글",
+      "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=1woyKesWO3wcWayvQkfcqjnYgac7zrqxMnZxQkLMsIJsWrnDjBdq2X2OQ8wTmTac?key=911&bbsNo=199&nttNo=27675&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "korail.com",
+      "tags": [
+        "보도자료",
+        "협약"
+      ]
+    },
+    {
+      "agency": "주택도시보증공사",
+      "type": "공기업",
+      "date": "2026-12-10",
+      "title": "HUG, 전월세 안심신탁사업을 통한 주거안정 금융혁신 정책 대토론회 개최",
+      "url": "https://www.khug.or.kr/hug/web/cs/no/csno000006.jsp?id=45&mode=S&currentPage=1&articleId=38803&t_title=게시물 읽기 (HUG, 전월세 안심신탁사업을 통한 주거안정 금융혁신 정책 대토론회 개최)",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khug.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국수력원자력",
+      "type": "공기업",
+      "date": "2026-12-10",
+      "title": "--> 보도 한국수력원자력, 영남권 공공기관들과 감사 품질 고도화 방안 모색 한국수력원자력, 영남권 공공기관들과 감사 품질 고도화 방안 모색 - '제1회 부울경·대구경북 공공기관 자체감사활동 교류회' 개최 - 한국수력원자력(사장 김회천, 이하 한수원)이 9일 경주 신라연수원에서 영남권 5개 공공기관 자체감사기구 관계자들이 참석한 가운데 ‘제1회 부울경/대구경북 공공기관 자체감사활동 교류회’를 개최했다. 이번 교류회는 감사원의 ‘국민 편익 증진’... 작성일 : 2026-12-10",
+      "url": "https://www.khnp.co.kr/main/selectBbsNttView.do?key=2289&bbsNo=71&nttNo=78210&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khnp.co.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "국민건강보험공단",
+      "type": "준정부기관",
+      "date": "2026-12-10",
+      "title": "국민건강보험공단, 전국 동시 ‘그냥드림’ 먹거리 꾸러미 전달 행사 펼쳐",
+      "url": "https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11015853&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "nhis.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국장학재단",
+      "type": "준정부기관",
+      "date": "2026-12-10",
+      "title": "[보도자료] 한국장학재단 대전청년창업센터 입주기업 늘푸른디에이에스, 2026년 혁신 소상공인 AI 활용지원 사업 선정 2026.12.10.",
+      "url": "https://www.kosaf.go.kr/ko/info.do?mode=view&searchStr=&searchType=&page=1&ctgrId1=&ctgrId2=&seqNo=21570&pg=press01_02",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kosaf.go.kr",
+      "tags": [
+        "보도자료",
+        "청년"
+      ]
+    },
+    {
+      "agency": "한국자산관리공사",
+      "type": "준정부기관",
+      "date": "2026-12-10",
+      "title": "캠코, 온비드에 「부동산 실거래가 종합서비스」 도입... 정보 비교 더 쉽게 새 글",
+      "url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29556&mId=0701030000&ptIdx=282",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kamco.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "건강보험심사평가원",
+      "type": "준정부기관",
+      "date": "2026-12-10",
+      "title": "심평원 부산본부, 지역사회공헌 7년 연속 인정, 3년 연속 최고등급 ‘S’ 획득",
+      "url": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=12003&pageIndex=1&pageIndex2=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "hira.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국관광공사",
+      "type": "준정부기관",
+      "date": "2026-12-10",
+      "title": "한국관광공사, 2026 DMO 성과 공유 및 2027 사업 공모 설명회 개최",
+      "url": "https://knto.or.kr/pressRelease/550978?srchCtgry=&srchStdg=&fieldTy=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "knto.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
       "agency": "한국수자원공사",
       "type": "공기업",
       "date": "2026-12-09",
@@ -703,6 +801,54 @@
       "url": "https://www.knoc.co.kr/sub11/sub11_1.jsp?page=1&num=1016&mode=view&field=&text=&bid=NEWS&ses=USERSESSION&psize=12",
       "source": "기관 공식 보도자료 게시판",
       "officialDomain": "knoc.co.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국자산관리공사",
+      "type": "준정부기관",
+      "date": "2026-12-09",
+      "title": "캠코, ‘코로나 피해 소상공인 특별채무조정 프로그램’ 대국민 명칭 공모",
+      "url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29554&mId=0701030000&ptIdx=282",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kamco.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "대한무역투자진흥공사",
+      "type": "준정부기관",
+      "date": "2026-12-09",
+      "title": "중국 산업계도 친환경 바람, K-환경기업에 새 기회 코트라, 「중국 환경설비 ...",
+      "url": "https://www.kotra.or.kr/module/ntt/unity/selectNttDetailAjax.do?siteSeq=20000002134&bbsSeq=20000026822&pageIndex=1&menuSeq=41000022002&pageMode=B&sitecntntsSeq=20000004864&tabTyCode=dataManage&mngrAt=N&nttSeq=29803",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kotra.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "대한무역투자진흥공사",
+      "type": "준정부기관",
+      "date": "2026-12-09",
+      "title": "2027 세계시장, 인공지능·불확실성이 키우는 새로운 기회 새해 해외시장 키워...",
+      "url": "https://www.kotra.or.kr/module/ntt/unity/selectNttDetailAjax.do?siteSeq=20000002134&bbsSeq=20000026822&pageIndex=1&menuSeq=41000022002&pageMode=B&sitecntntsSeq=20000004864&tabTyCode=dataManage&mngrAt=N&nttSeq=29802",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kotra.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "대한무역투자진흥공사",
+      "type": "준정부기관",
+      "date": "2026-12-09",
+      "title": "코트라「해외경제정보드림」포털, 연 방문자 2천만 명 돌파 통상환경 급변 속 해...",
+      "url": "https://www.kotra.or.kr/module/ntt/unity/selectNttDetailAjax.do?siteSeq=20000002134&bbsSeq=20000026822&pageIndex=1&menuSeq=41000022002&pageMode=B&sitecntntsSeq=20000004864&tabTyCode=dataManage&mngrAt=N&nttSeq=29801",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kotra.or.kr",
       "tags": [
         "보도자료"
       ]
@@ -1676,6 +1822,18 @@
       "url": "https://www.kibo.or.kr/main/board/boardType05.do?mode=view&articleNo=68661&article.offset=0&articleLimit=10",
       "source": "기관 공식 보도자료 게시판",
       "officialDomain": "kibo.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한전KPS",
+      "type": "공기업",
+      "date": "2026-12-03",
+      "title": "한전KPS, 인적자원개발대회 ‘종합대상+프로그램대상’ 동시 수상 2026-12-03",
+      "url": "https://www.kps.co.kr/web/Board/48526/detailView.do?pageIndex=1&menu=2468",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kps.co.kr",
       "tags": [
         "보도자료"
       ]

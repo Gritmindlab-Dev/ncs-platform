@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-10T03:11:18.567223+00:00",
+  "generatedAt": "2026-12-10T22:54:09.129453+00:00",
   "source": "verified official press-release boards only",
   "configuredAgencyCount": 35,
   "totalAgencyCount": 91,
-  "successfulAgencyCount": 18,
-  "itemCount": 1973,
+  "successfulAgencyCount": 19,
+  "itemCount": 1994,
   "health": [
     {
       "agency": "한국전력공사",
@@ -118,8 +118,8 @@
     },
     {
       "agency": "기술보증기금",
-      "status": "error",
-      "message": "GET 실패: <urlopen error timed out>"
+      "status": "ok",
+      "itemCount": 10
     },
     {
       "agency": "예금보험공사",
@@ -564,6 +564,225 @@
     {
       "agency": "한국수자원공사",
       "type": "공기업",
+      "date": "2026-12-10",
+      "title": "한국수자원공사, 감사원 콘테스트에서 사전컨설팅 부문 4...",
+      "url": "https://www.kwater.or.kr/news/repoView.do?seq=141265&brdId=KO26&orderByField=&orderByDirection=&s_mid=36",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kwater.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국수자원공사",
+      "type": "공기업",
+      "date": "2026-12-10",
+      "title": "양승조 한국수자원공사 사장, “일터 안전은 타협 불가”...",
+      "url": "https://www.kwater.or.kr/news/repoView.do?seq=141264&brdId=KO26&orderByField=&orderByDirection=&s_mid=36",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kwater.or.kr",
+      "tags": [
+        "보도자료",
+        "안전"
+      ]
+    },
+    {
+      "agency": "주택도시보증공사",
+      "type": "공기업",
+      "date": "2026-12-10",
+      "title": "주택도시보증공사(HUG), 김미선 상임이사 선임",
+      "url": "https://www.khug.or.kr/hug/web/cs/no/csno000006.jsp?id=45&mode=S&currentPage=1&articleId=38805&t_title=게시물 읽기 (주택도시보증공사(HUG), 김미선 상임이사 선임)",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khug.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국수력원자력",
+      "type": "공기업",
+      "date": "2026-12-10",
+      "title": "--> 보도 한국수력원자력, 공공기관 혁신성과 경진대회 우수상 수상 한국수력원자력, 공공기관 혁신성과 경진대회 우수상 수상 - 지자체와 협업 모델 구현한 '지역 상생 분산형 연료전지 사업' 혁신성 인정 - 한국수력원자력(사장 김회천, 이하 한수원)이 한국행정학회가 주관한 '2026 공공기관 혁신성과 경진대회'에서 '경계를 넘어 협력하는 공공혁신 분야' 우수상을 수상했다. 이번 경진대회는 공공부문의 혁신 우수사례를 발굴하고, 학계와 실무 현장 간 협력을 확대하기 위해 마... 작성일 : 2026-12-10",
+      "url": "https://www.khnp.co.kr/main/selectBbsNttView.do?key=2289&bbsNo=71&nttNo=78190&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khnp.co.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국수력원자력",
+      "type": "공기업",
+      "date": "2026-12-10",
+      "title": "--> 보도 한국수력원자력, 체코 두코바니 원전 시공사 선정 착수... 시운전 정비 계약 체결 한국수력원자력, 체코 두코바니 원전 시공사 선정 착수... 시운전 정비 계약 체결 - 체코 부총리 방한 계기 한-체코 원전산업 협력 확대, 한전KPS와 협력계약 체결 - - 국내 주요 건설사 6개사 대상 신규 시공사 선정 사전설명회 개최 - 한국수력원자력(사장 김회천, 이하 한수원)이 10일 카렐 하블리첵 체코 제1부총리 겸 산업통상부 장관의 방한을 계기로 더그랜드롯데 서울호텔에서 개최된 ‘제4차 한-체코 두코바니 원... 작성일 : 2026-12-10",
+      "url": "https://www.khnp.co.kr/main/selectBbsNttView.do?key=2289&bbsNo=71&nttNo=78214&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khnp.co.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국수력원자력",
+      "type": "공기업",
+      "date": "2026-12-10",
+      "title": "--> 보도 한국수력원자력, 합천 신규 양수발전소 건설 예정지 취약계층에 따뜻한 나눔 실천 한국수력원자력, 합천 신규 양수발전소 건설 예정지 취약계층에 따뜻한 나눔 실천 - 취약계층 50가구에 식료품, 생활용품 꾸러미 전달...지역과 소통·상생 이어가 - 한국수력원자력(사장 김회천, 이하 한수원)이 10일 신규 양수발전소 건설 예정지인 경남 합천군 묘산면의 취약계층 50가구에 생필품 꾸러미를 전달하며 따뜻한 나눔을 실천했다. 이번 나눔은 연말을 맞아 어려운 이웃에게 온정을 전하고, 신규 양... 작성일 : 2026-12-10",
+      "url": "https://www.khnp.co.kr/main/selectBbsNttView.do?key=2289&bbsNo=71&nttNo=78189&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khnp.co.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국수력원자력",
+      "type": "공기업",
+      "date": "2026-12-10",
+      "title": "--> 보도 한국수력원자력, 한국자산관리공사와 금융지원 업무협약 체결 한국수력원자력, 한국자산관리공사와 금융지원 업무협약 체결 - 국내 최초 원전 공급망 기자재 산업지원을 위한 업무협약 - 한국수력원자력(사장 김회천, 이하 한수원)이 원전 공급망 중소·중견기업 금융 부담 완화와 경영 안정 지원에 나선다. 한수원은 10일 한수원 방사선보건원에서 한국자산관리공사(사장 정정훈)와 원전 공급망 중소·중견기업 금융지원을 위한 업무협약을 체결했다. ... 작성일 : 2026-12-10",
+      "url": "https://www.khnp.co.kr/main/selectBbsNttView.do?key=2289&bbsNo=71&nttNo=78187&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khnp.co.kr",
+      "tags": [
+        "보도자료",
+        "협약"
+      ]
+    },
+    {
+      "agency": "국민건강보험공단",
+      "type": "준정부기관",
+      "date": "2026-12-10",
+      "title": "국민건강보험공단, 4년간 폐전기？전자제품 약 200톤 자원순환 … 장관 표창 수상",
+      "url": "https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11015855&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "nhis.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "기술보증기금",
+      "type": "준정부기관",
+      "date": "2026-12-10",
+      "title": "기술보증기금, 조희수 상임이사 선임",
+      "url": "https://www.kibo.or.kr/main/board/boardType05.do?mode=view&articleNo=68739&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kibo.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국자산관리공사",
+      "type": "준정부기관",
+      "date": "2026-12-10",
+      "title": "캠코, 동의대와 지역 상생 연구 성과 공유...부산 맞춤형 해법 모색",
+      "url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29557&mId=0701030000&ptIdx=282",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kamco.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국자산관리공사",
+      "type": "준정부기관",
+      "date": "2026-12-10",
+      "title": "캠코, 온비드에 「부동산 실거래가 종합서비스」 도입... 정보 비교 더 쉽게",
+      "url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29556&mId=0701030000&ptIdx=282",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kamco.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "대한무역투자진흥공사",
+      "type": "준정부기관",
+      "date": "2026-12-10",
+      "title": "코트라, 김장 나눔으로 지역사회 온정 전해【12.10.】",
+      "url": "https://www.kotra.or.kr/module/ntt/unity/selectNttDetailAjax.do?siteSeq=20000002134&bbsSeq=20000026822&pageIndex=1&menuSeq=41000022002&pageMode=B&sitecntntsSeq=20000004864&tabTyCode=dataManage&mngrAt=N&nttSeq=29808",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kotra.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "대한무역투자진흥공사",
+      "type": "준정부기관",
+      "date": "2026-12-10",
+      "title": "인공지능 활용해 지역기업 해외진출 역량 높여 코트라 인공지능무역지원센터-제주,...",
+      "url": "https://www.kotra.or.kr/module/ntt/unity/selectNttDetailAjax.do?siteSeq=20000002134&bbsSeq=20000026822&pageIndex=1&menuSeq=41000022002&pageMode=B&sitecntntsSeq=20000004864&tabTyCode=dataManage&mngrAt=N&nttSeq=29807",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kotra.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "대한무역투자진흥공사",
+      "type": "준정부기관",
+      "date": "2026-12-10",
+      "title": "2027 미·중·유럽연합 통상장벽 넘을 ‘해법 미리보기’ 코트라·대외경제정책연...",
+      "url": "https://www.kotra.or.kr/module/ntt/unity/selectNttDetailAjax.do?siteSeq=20000002134&bbsSeq=20000026822&pageIndex=1&menuSeq=41000022002&pageMode=B&sitecntntsSeq=20000004864&tabTyCode=dataManage&mngrAt=N&nttSeq=29806",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kotra.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "건강보험심사평가원",
+      "type": "준정부기관",
+      "date": "2026-12-10",
+      "title": "심평원 전북본부, ‘세계 인권의 날’ 맞아 중증발달장애 환우 인권 보호 활동 및 나눔 실천",
+      "url": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=12005&pageIndex=1&pageIndex2=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "hira.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "건강보험심사평가원",
+      "type": "준정부기관",
+      "date": "2026-12-10",
+      "title": "심평원 전남광주본부, 지역사회공헌 인정패·보건복지부장관 표창 동시 수상",
+      "url": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=12004&pageIndex=1&pageIndex2=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "hira.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국장애인고용공단",
+      "type": "준정부기관",
+      "date": "2026-12-10",
+      "title": "한국장애인고용공단-기아(주) ‘자회사형 장애인표준사업장 설립’ 업무협약",
+      "url": "https://www.kead.or.kr/bbs/bodo/bbsView.do?menuId=MENU0893&bbsCnId=218198",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kead.or.kr",
+      "tags": [
+        "보도자료",
+        "협약"
+      ]
+    },
+    {
+      "agency": "한국장애인고용공단",
+      "type": "준정부기관",
+      "date": "2026-12-10",
+      "title": "한국장애인고용공단, 내가 만드는 ‘동행카드’ 디자인 공모전 수상작 선정",
+      "url": "https://www.kead.or.kr/bbs/bodo/bbsView.do?menuId=MENU0893&bbsCnId=218187",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kead.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국수자원공사",
+      "type": "공기업",
       "date": "2026-12-09",
       "title": "한국수자원공사 AI·디지털트윈 물관리, 일본 방재 현장...",
       "url": "https://www.kwater.or.kr/news/repoView.do?seq=141262&brdId=KO26&orderByField=&orderByDirection=&s_mid=36",
@@ -854,6 +1073,18 @@
       ]
     },
     {
+      "agency": "기술보증기금",
+      "type": "준정부기관",
+      "date": "2026-12-09",
+      "title": "기보, 관악구청 관악중소벤처진흥원과 혁신스타트업 육성 맞손",
+      "url": "https://www.kibo.or.kr/main/board/boardType05.do?mode=view&articleNo=68738&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kibo.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
       "agency": "한국철도공사",
       "type": "공기업",
       "date": "2026-12-08",
@@ -1019,6 +1250,18 @@
       "url": "https://www.khnp.co.kr/main/selectBbsNttView.do?key=2289&bbsNo=71&nttNo=78207&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
       "source": "기관 공식 보도자료 게시판",
       "officialDomain": "khnp.co.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "기술보증기금",
+      "type": "준정부기관",
+      "date": "2026-12-08",
+      "title": "기보, 연말 맞아 올해 두 번째 사회공헌주간 운영",
+      "url": "https://www.kibo.or.kr/main/board/boardType05.do?mode=view&articleNo=68737&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kibo.or.kr",
       "tags": [
         "보도자료"
       ]
@@ -1588,6 +1831,18 @@
       "url": "https://www.kibo.or.kr/main/board/boardType05.do?mode=view&articleNo=68663&article.offset=0&articleLimit=10",
       "source": "기관 공식 보도자료 게시판",
       "officialDomain": "kibo.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한전KPS",
+      "type": "공기업",
+      "date": "2026-12-04",
+      "title": "한전KPS, ‘2026 환경사랑 실천 공모전’ 시행 2026-12-04",
+      "url": "https://www.kps.co.kr/web/Board/48527/detailView.do?pageIndex=1&menu=2468",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kps.co.kr",
       "tags": [
         "보도자료"
       ]

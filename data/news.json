@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-10T22:54:09.129453+00:00",
+  "generatedAt": "2026-12-11T15:15:38.774740+00:00",
   "source": "verified official press-release boards only",
   "configuredAgencyCount": 35,
   "totalAgencyCount": 91,
   "successfulAgencyCount": 19,
-  "itemCount": 1994,
+  "itemCount": 2007,
   "health": [
     {
       "agency": "한국전력공사",
@@ -463,6 +463,167 @@
     }
   ],
   "items": [
+    {
+      "agency": "주택도시보증공사",
+      "type": "공기업",
+      "date": "2026-12-11",
+      "title": "HUG, 주택공급 활성화를 위해 신탁방식 정비사업 제도 개선",
+      "url": "https://www.khug.or.kr/hug/web/cs/no/csno000006.jsp?id=45&mode=S&currentPage=1&articleId=38809&t_title=게시물 읽기 (HUG, 주택공급 활성화를 위해 신탁방식 정비사업 제도 개선)",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khug.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국수력원자력",
+      "type": "공기업",
+      "date": "2026-12-11",
+      "title": "--> 보도 한국수력원자력, 기후부·산업부와 '2026년 하반기 재난안전관리 워크숍' 개최 한국수력원자력, 기후부·산업부와 '2026년 하반기 재난안전관리 워크숍' 개최 - ‘함께 나누는 현장 경험, 함께 높이는 재난 대응력’ - 한국수력원자력(사장 김회천, 이하 한수원)이 10일과 11일 이틀간 경주 코모도 호텔에서 기후에너지환경부(이하 기후부), 산업통상부(이하 산업부)와 공동으로 ‘2026년도 하반기 재난안전관리 워크숍’을 개최했다. 기후부와... 작성일 : 2026-12-11",
+      "url": "https://www.khnp.co.kr/main/selectBbsNttView.do?key=2289&bbsNo=71&nttNo=78225&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khnp.co.kr",
+      "tags": [
+        "보도자료",
+        "안전"
+      ]
+    },
+    {
+      "agency": "국민건강보험공단",
+      "type": "준정부기관",
+      "date": "2026-12-11",
+      "title": "국민건강보험공단, 「2026년 통합돌봄 전문기관 성과공유대회」 개최",
+      "url": "https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11015896&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "nhis.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "국민건강보험공단",
+      "type": "준정부기관",
+      "date": "2026-12-11",
+      "title": "국민건강보험공단, 「2026년 통합재가서비스 성과공유회」 개최",
+      "url": "https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11015892&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "nhis.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "국민건강보험공단",
+      "type": "준정부기관",
+      "date": "2026-12-11",
+      "title": "국민건강보험공단, 자체감사 역량 우수성 대외적으로 인정받아",
+      "url": "https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11015891&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "nhis.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국장학재단",
+      "type": "준정부기관",
+      "date": "2026-12-11",
+      "title": "[보도자료] 한국장학재단, 공공기관 디지털 협력 협의회 정보보안소위 우수상 수상 2026.12.11.",
+      "url": "https://www.kosaf.go.kr/ko/info.do?mode=view&searchStr=&searchType=&page=1&ctgrId1=&ctgrId2=&seqNo=21578&pg=press01_02",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kosaf.go.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국장학재단",
+      "type": "준정부기관",
+      "date": "2026-12-11",
+      "title": "[보도자료] 한국장학재단 서울청년창업센터 입주기업 트라이미, 국내 대형 약국·마트 입점 이어 해외 판로 개척 추진 2026.12.11.",
+      "url": "https://www.kosaf.go.kr/ko/info.do?mode=view&searchStr=&searchType=&page=1&ctgrId1=&ctgrId2=&seqNo=21574&pg=press01_02",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kosaf.go.kr",
+      "tags": [
+        "보도자료",
+        "청년"
+      ]
+    },
+    {
+      "agency": "예금보험공사",
+      "type": "기타공공기관",
+      "date": "2026-12-11",
+      "title": "예금보험공사, 2026년 대한민국 교육기부대상(교육부장관상) 수상",
+      "url": "https://www.kdic.or.kr/di/medi/selectPbcrBbsDtl.do?bbsSeCd=bodo&cdVl=bodo&pstNo=60433",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kdic.or.kr",
+      "tags": [
+        "보도자료",
+        "교육"
+      ]
+    },
+    {
+      "agency": "한국자산관리공사",
+      "type": "준정부기관",
+      "date": "2026-12-11",
+      "title": "캠코, 3,153억 원 규모 압류재산 819건 공매",
+      "url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29561&mId=0701030000&ptIdx=282",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kamco.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국자산관리공사",
+      "type": "준정부기관",
+      "date": "2026-12-11",
+      "title": "캠코, 전세사기 피해주택 공매 개선 성과로 ‘2026년 사전컨설팅 콘테스트’ 최우수상 수상",
+      "url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29558&mId=0701030000&ptIdx=282",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kamco.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "건강보험심사평가원",
+      "type": "준정부기관",
+      "date": "2026-12-11",
+      "title": "심평원-제주특별자치도, 지역 완결적 필수의료 강화를 위한 업무협약(MOU) 체결",
+      "url": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=12007&pageIndex=1&pageIndex2=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "hira.or.kr",
+      "tags": [
+        "보도자료",
+        "협약"
+      ]
+    },
+    {
+      "agency": "건강보험심사평가원",
+      "type": "준정부기관",
+      "date": "2026-12-11",
+      "title": "심평원 경기북부본부, 지역 사회공헌 ‘복지부 장관상’ 수상",
+      "url": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=12006&pageIndex=1&pageIndex2=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "hira.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국장애인고용공단",
+      "type": "준정부기관",
+      "date": "2026-12-11",
+      "title": "한국장애인고용공단-기아(주) ‘자회사형 장애인표준사업장 설립’ 업무협약",
+      "url": "https://www.kead.or.kr/bbs/bodo/bbsView.do?menuId=MENU0893&bbsCnId=218216",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kead.or.kr",
+      "tags": [
+        "보도자료",
+        "협약"
+      ]
+    },
     {
       "agency": "한국철도공사",
       "type": "공기업",

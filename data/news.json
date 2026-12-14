@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-13T13:39:17.948539+00:00",
+  "generatedAt": "2026-12-14T14:15:42.761761+00:00",
   "source": "verified official press-release boards only",
   "configuredAgencyCount": 35,
   "totalAgencyCount": 91,
-  "successfulAgencyCount": 16,
-  "itemCount": 2007,
+  "successfulAgencyCount": 19,
+  "itemCount": 2025,
   "health": [
     {
       "agency": "한국전력공사",
@@ -19,7 +19,7 @@
     {
       "agency": "한국도로공사",
       "status": "error",
-      "message": "게시판 구조에서 항목을 찾지 못함 (규칙 재확인 필요)"
+      "message": "GET 실패: <urlopen error timed out>"
     },
     {
       "agency": "한국철도공사",
@@ -143,8 +143,8 @@
     },
     {
       "agency": "대한무역투자진흥공사",
-      "status": "error",
-      "message": "GET 실패: <urlopen error timed out>"
+      "status": "ok",
+      "itemCount": 8
     },
     {
       "agency": "한국농수산식품유통공사",
@@ -178,8 +178,8 @@
     },
     {
       "agency": "공무원연금공단",
-      "status": "error",
-      "message": "GET 실패: <urlopen error timed out>"
+      "status": "ok",
+      "itemCount": 10
     },
     {
       "agency": "정보통신기획평가원",
@@ -188,8 +188,8 @@
     },
     {
       "agency": "한국산림복지진흥원",
-      "status": "error",
-      "message": "GET 실패: <urlopen error timed out>"
+      "status": "ok",
+      "itemCount": 10
     },
     {
       "agency": "한국산업안전보건공단",
@@ -219,7 +219,7 @@
     {
       "agency": "한국해양교통안전공단",
       "status": "error",
-      "message": "GET 실패: <urlopen error timed out>"
+      "message": "게시판 구조에서 항목을 찾지 못함 (규칙 재확인 필요)"
     },
     {
       "agency": "한전KDN",
@@ -464,6 +464,166 @@
   ],
   "items": [
     {
+      "agency": "한국철도공사",
+      "type": "공기업",
+      "date": "2026-12-14",
+      "title": "--> 1호선 방학역 인근 이삿짐 사다리차 전도 복구 완료, 전동열차 운행 재개 (최종) 새글",
+      "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=EqCCUaD22pf61ZEG559sGmJdjObLrm50VOaTYp15mII1L9PpjiZlWqsWRdTpd41A?key=911&bbsNo=199&nttNo=27703&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "korail.com",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국철도공사",
+      "type": "공기업",
+      "date": "2026-12-14",
+      "title": "--> 경원선 방학~창동역 구간 이삿짐 사다리차 전도로 전동열차 운행 차질(1보) 새글",
+      "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=EqCCUaD22pf61ZEG559sGmJdjObLrm50VOaTYp15mII1L9PpjiZlWqsWRdTpd41A?key=911&bbsNo=199&nttNo=27701&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "korail.com",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국수력원자력",
+      "type": "공기업",
+      "date": "2026-12-14",
+      "title": "--> 보도 한국수력원자력, 한국산업안전보건공단과 안전문화 확산에 맞손 한국수력원자력, 한국산업안전보건공단과 안전문화 확산에 맞손 - 안전한 일터 조성 위한 업무협약 체결 - 한국수력원자력(사장 김회천, 이하 한수원)이 14일 한수원 본사에서 안전체험 기반 안전문화 확산과 안전격차 해소를 위해 한국산업안전보건공단과 업무협약을 체결했다. 이번 협약은 양 기관이 보유한 산업재해 예방 전문성과 안전교육 인프라를 연계해 원전·양수 등 한수원 사업장 종사자와 협력사의 안전의식을 높이고, 지... 작성일 : 2026-12-14",
+      "url": "https://www.khnp.co.kr/main/selectBbsNttView.do?key=2289&bbsNo=71&nttNo=78257&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khnp.co.kr",
+      "tags": [
+        "보도자료",
+        "교육",
+        "협약",
+        "안전"
+      ]
+    },
+    {
+      "agency": "한국남동발전",
+      "type": "공기업",
+      "date": "2026-12-14",
+      "title": "(12.11) KOEN 한국남동발전, 감사실 2026 감사 분야 대외수상...",
+      "url": "https://www.koenergy.kr/kosep/fr/bo/board/view.do?menuCd=FN030905&ntcobSeq=64296",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "koenergy.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국장학재단",
+      "type": "준정부기관",
+      "date": "2026-12-14",
+      "title": "[보도자료] 한국장학재단 대구청년창업센터 입주기업 (주)멜라카, 125만 달러 규모 수출계약 체결 2026.12.14.",
+      "url": "https://www.kosaf.go.kr/ko/info.do?mode=view&searchStr=&searchType=&page=1&ctgrId1=&ctgrId2=&seqNo=21580&pg=press01_02",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kosaf.go.kr",
+      "tags": [
+        "보도자료",
+        "청년"
+      ]
+    },
+    {
+      "agency": "한국장학재단",
+      "type": "준정부기관",
+      "date": "2026-12-14",
+      "title": "[보도자료] 국민 신뢰 높인 감사 리더십 한국장학재단 정창윤 상임감사, 한국공공기관감사협회 최고감사인상 수상 2026.12.14.",
+      "url": "https://www.kosaf.go.kr/ko/info.do?mode=view&searchStr=&searchType=&page=1&ctgrId1=&ctgrId2=&seqNo=21579&pg=press01_02",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kosaf.go.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국자산관리공사",
+      "type": "준정부기관",
+      "date": "2026-12-14",
+      "title": "캠코, 대전통합청사로 「제12회 국유재산 건축상」 대상 수상 새 글",
+      "url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29564&mId=0701030000&ptIdx=282",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kamco.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국자산관리공사",
+      "type": "준정부기관",
+      "date": "2026-12-14",
+      "title": "캠코, 「제4차 해운사 ESG 진단ㆍ컨설팅 성과공유 세미나」 개최 새 글",
+      "url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29562&mId=0701030000&ptIdx=282",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kamco.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "건강보험심사평가원",
+      "type": "준정부기관",
+      "date": "2026-12-14",
+      "title": "심평원, 감사품질혁신상 등 감사인대회 4개 부문 수상... 감사자문위 재정비도 마쳐",
+      "url": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=12008&pageIndex=1&pageIndex2=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "hira.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "공무원연금공단",
+      "type": "준정부기관",
+      "date": "2026-12-14",
+      "title": "공무원연금공단, 지역사회공헌인정제 3년 연속 최고등급 달성",
+      "url": "https://www.geps.or.kr/notiCommunication_news/43814?curPage=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "geps.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국산림복지진흥원",
+      "type": "준정부기관",
+      "date": "2026-12-14",
+      "title": "\"우리 마을 숲을 여행상품으로\" ···산림복지진흥원, 숲여행 특화 산촌마을 육성 참여마을 모집",
+      "url": "https://www.fowi.or.kr/user/bbs/bbsView.do?bbsManageId=23&bbsId=9419",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "fowi.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국관광공사",
+      "type": "준정부기관",
+      "date": "2026-12-14",
+      "title": "한국관광공사, AI관광집사로 관광취약계층 관람 길 넓힌다",
+      "url": "https://knto.or.kr/pressRelease/550981?srchCtgry=&srchStdg=&fieldTy=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "knto.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국관광공사",
+      "type": "준정부기관",
+      "date": "2026-12-14",
+      "title": "한국관광공사, 카자흐스탄 에너지산업 협회와 방한 의료·웰니스관광 활성화 나선다",
+      "url": "https://knto.or.kr/pressRelease/550980?srchCtgry=&srchStdg=&fieldTy=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "knto.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
       "agency": "주택도시보증공사",
       "type": "공기업",
       "date": "2026-12-11",
@@ -622,6 +782,18 @@
       "tags": [
         "보도자료",
         "협약"
+      ]
+    },
+    {
+      "agency": "공무원연금공단",
+      "type": "준정부기관",
+      "date": "2026-12-11",
+      "title": "공무원연금공단, '2026 한국공공기관 감사인대회' 기관·개인 부문 최우수상 수상",
+      "url": "https://www.geps.or.kr/notiCommunication_news/44179?curPage=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "geps.or.kr",
+      "tags": [
+        "보도자료"
       ]
     },
     {
@@ -942,6 +1114,30 @@
       ]
     },
     {
+      "agency": "공무원연금공단",
+      "type": "준정부기관",
+      "date": "2026-12-10",
+      "title": "공무원연금공단, 퇴직공무원 사회공헌활동의 새로운 전환 모색",
+      "url": "https://www.geps.or.kr/notiCommunication_news/44155?curPage=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "geps.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "공무원연금공단",
+      "type": "준정부기관",
+      "date": "2026-12-10",
+      "title": "공무원연금공단, 퇴직준비 모범사례 공모전 시상식 개최",
+      "url": "https://www.geps.or.kr/notiCommunication_news/44151?curPage=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "geps.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
       "agency": "한국수자원공사",
       "type": "공기업",
       "date": "2026-12-09",
@@ -1241,6 +1437,18 @@
       "url": "https://www.kibo.or.kr/main/board/boardType05.do?mode=view&articleNo=68738&article.offset=0&articleLimit=10",
       "source": "기관 공식 보도자료 게시판",
       "officialDomain": "kibo.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "공무원연금공단",
+      "type": "준정부기관",
+      "date": "2026-12-09",
+      "title": "공무원연금공단 대전노은 상록아파트, 유성구 ‘탄소발자국 우수아파트’ 2년 연속 인증",
+      "url": "https://www.geps.or.kr/notiCommunication_news/44172?curPage=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "geps.or.kr",
       "tags": [
         "보도자료"
       ]
@@ -1726,6 +1934,18 @@
       "url": "https://www.kotra.or.kr/module/ntt/unity/selectNttDetailAjax.do?siteSeq=20000002134&bbsSeq=20000026822&pageIndex=1&menuSeq=41000022002&pageMode=B&sitecntntsSeq=20000004864&tabTyCode=dataManage&mngrAt=N&nttSeq=29786",
       "source": "기관 공식 보도자료 게시판",
       "officialDomain": "kotra.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국철도공사",
+      "type": "공기업",
+      "date": "2026-12-07",
+      "title": "--> 코레일, 베트남에 ‘K-철도’ 운영 경험 전수",
+      "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=EqCCUaD22pf61ZEG559sGmJdjObLrm50VOaTYp15mII1L9PpjiZlWqsWRdTpd41A?key=911&bbsNo=199&nttNo=27659&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "korail.com",
       "tags": [
         "보도자료"
       ]

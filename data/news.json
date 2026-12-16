@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-15T19:39:02.208119+00:00",
+  "generatedAt": "2026-12-16T11:51:00.613100+00:00",
   "source": "verified official press-release boards only",
   "configuredAgencyCount": 35,
   "totalAgencyCount": 91,
   "successfulAgencyCount": 18,
-  "itemCount": 2050,
+  "itemCount": 2071,
   "health": [
     {
       "agency": "한국전력공사",
@@ -463,6 +463,225 @@
     }
   ],
   "items": [
+    {
+      "agency": "한국수자원공사",
+      "type": "공기업",
+      "date": "2026-12-16",
+      "title": "한국수자원공사, 내부통제로 경영 기반 다져 ‘창립 60...",
+      "url": "https://www.kwater.or.kr/news/repoView.do?seq=141279&brdId=KO26&orderByField=&orderByDirection=&s_mid=36",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kwater.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국철도공사",
+      "type": "공기업",
+      "date": "2026-12-16",
+      "title": "--> 한국철도공사-국가철도공단, 철도자산 공동 개발 본격 추진 새글",
+      "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=gtV1GyHPhBUWDXOyfhnGfzsC4feuSOUC700JJZNJZWLoBQfMj507amILfejHhw5v?key=911&bbsNo=199&nttNo=27709&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "korail.com",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "주택도시보증공사",
+      "type": "공기업",
+      "date": "2026-12-16",
+      "title": "HUG, 'AI 윤리 준수기관 확인마크' 획득",
+      "url": "https://www.khug.or.kr/hug/web/cs/no/csno000006.jsp?id=45&mode=S&currentPage=1&articleId=38819&t_title=게시물 읽기 (HUG, 'AI 윤리 준수기관 확인마크' 획득)",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khug.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국수력원자력",
+      "type": "공기업",
+      "date": "2026-12-16",
+      "title": "--> 보도 한국수력원자력, 'e-안심하우스' 준공...취약계층 주거환경 개선 지원 한국수력원자력, 'e-안심하우스' 준공...취약계층 주거환경 개선 지원 - 영덕군까지 사업 확대, 올해 전국 230가구, 사회복지시설 6개소 주거환경 개선 완료 - 한국수력원자력(사장 김회천, 이하 한수원)이 16일 경북 영덕군청에서 에너지 취약계층의 주거환경 개선을 위한 ‘2026년도 e-안심하우스’ 사업 준공식을 개최했다. 이날 행사에는 한장희 한수원 기획본부장과 조주홍 영덕군수, 김미영 한국에너지... 작성일 : 2026-12-16",
+      "url": "https://www.khnp.co.kr/main/selectBbsNttView.do?key=2289&bbsNo=71&nttNo=78308&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khnp.co.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국수력원자력",
+      "type": "공기업",
+      "date": "2026-12-16",
+      "title": "--> 설명 12.15 연합뉴스 등 [홍천양수발전소 '기습 벌목'] 보도 관련 설명자료 연합뉴스(12.15), [홍천양수발전소 ‘기습 벌목’···노동·농민단체 “공사 중단하라”] 경향신문(12.16) [주민95%의 반대, 690번의 집회에도 ··· 홍천 양수발전소 건설 강행] 보도에 대해 설명드립니다. □ 한국수력원자력㈜는 홍천군 자율유치 의사에 따라 홍천양수 건설사... 작성일 : 2026-12-16",
+      "url": "https://www.khnp.co.kr/main/selectBbsNttView.do?key=2289&bbsNo=71&nttNo=78271&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khnp.co.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국수력원자력",
+      "type": "공기업",
+      "date": "2026-12-16",
+      "title": "--> 보도 한국수력원자력, 전북 서남권 800MW 해상풍력 사업 본격 추진 한국수력원자력, 전북 서남권 800MW 해상풍력 사업 본격 추진 - 전북특별차지도 및 컨소시엄 참여사 간 협력협약 체결 - - 지역상생 및 해상풍력 산업생태계 활성화 도모 - 한국수력원자력(사장 김회천, 이하, 한수원)이 15일 전북특별자치도청에서 전북특별자치도 및 컨소시엄 참여사*와 ‘전북 서남권 해상풍력 확산단지1(부안 800MW) 발전사업’의 성공적 추진을 위한 협력협약을 체결했다. * 컨소시엄 참여사: 한국동... 작성일 : 2026-12-16",
+      "url": "https://www.khnp.co.kr/main/selectBbsNttView.do?key=2289&bbsNo=71&nttNo=78270&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khnp.co.kr",
+      "tags": [
+        "보도자료",
+        "협약"
+      ]
+    },
+    {
+      "agency": "한국남동발전",
+      "type": "공기업",
+      "date": "2026-12-16",
+      "title": "(12.16) KOEN 한국남동발전, 기후리스크 대응전략 고도화... 에...",
+      "url": "https://www.koenergy.kr/kosep/fr/bo/board/view.do?menuCd=FN030905&ntcobSeq=64300",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "koenergy.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국남동발전",
+      "type": "공기업",
+      "date": "2026-12-16",
+      "title": "(12.16) KOEN 한국남동발전, 위기관리 매뉴얼 경진대회 ‘국무총리...",
+      "url": "https://www.koenergy.kr/kosep/fr/bo/board/view.do?menuCd=FN030905&ntcobSeq=64299",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "koenergy.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국남동발전",
+      "type": "공기업",
+      "date": "2026-12-16",
+      "title": "(12.16) KOEN 한국남동발전, 공기업 최초 2년 연속 종합청렴도 ...",
+      "url": "https://www.koenergy.kr/kosep/fr/bo/board/view.do?menuCd=FN030905&ntcobSeq=64298",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "koenergy.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "국민건강보험공단",
+      "type": "준정부기관",
+      "date": "2026-12-16",
+      "title": "국민건강보험공단, 약가협상체계 품질경영시스템(ISO9001) 16년 연속 ‘적합’ 판정",
+      "url": "https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11016001&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "nhis.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국장학재단",
+      "type": "준정부기관",
+      "date": "2026-12-16",
+      "title": "[보도자료] 한국장학재단, 망분리 환경에서도 생성형 AI로 감사, AI 기반 디지털 감사 연구논문 감사원 감사논집 게재 2026.12.16.",
+      "url": "https://www.kosaf.go.kr/ko/info.do?mode=view&searchStr=&searchType=&page=1&ctgrId1=&ctgrId2=&seqNo=21582&pg=press01_02",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kosaf.go.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국자산관리공사",
+      "type": "준정부기관",
+      "date": "2026-12-16",
+      "title": "캠코, 온비드 기부공매 수익금·물품으로 지역 취약계층 지원 새 글",
+      "url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29569&mId=0701030000&ptIdx=282",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kamco.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한전KPS",
+      "type": "공기업",
+      "date": "2026-12-16",
+      "title": "한전KPS, 권익위 주관 종합청렴도 우수등급 달성 새 글 2026-12-16",
+      "url": "https://www.kps.co.kr/web/Board/49431/detailView.do?pageIndex=1&menu=2468",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kps.co.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한전KPS",
+      "type": "공기업",
+      "date": "2026-12-16",
+      "title": "한전KPS, 브라질·UAE·루마니아 넘어 체코까지 글로벌 원전정비 시장 절대강자로 자리매김 새 글 2026-12-16",
+      "url": "https://www.kps.co.kr/web/Board/49425/detailView.do?pageIndex=1&menu=2468",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kps.co.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "건강보험심사평가원",
+      "type": "준정부기관",
+      "date": "2026-12-16",
+      "title": "심평원, AI 친화적 심사기준 첫 공개",
+      "url": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=12011&pageIndex=1&pageIndex2=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "hira.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "공무원연금공단",
+      "type": "준정부기관",
+      "date": "2026-12-16",
+      "title": "공무원연금공단, 공무원 가족 소통부터 심신 회복까지 맞춤형 캠프 운영",
+      "url": "https://www.geps.or.kr/notiCommunication_news/44217?curPage=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "geps.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "공무원연금공단",
+      "type": "준정부기관",
+      "date": "2026-12-16",
+      "title": "공무원연금공단, ‘인공지능(AI) 일잘러 3인방’이 바꾼 것은?",
+      "url": "https://www.geps.or.kr/notiCommunication_news/44200?curPage=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "geps.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국장애인고용공단",
+      "type": "준정부기관",
+      "date": "2026-12-16",
+      "title": "한국장애인고용공단-한국승강기안전공단 장애인 고용증진·승강기 안전문화 확산 협약 체결",
+      "url": "https://www.kead.or.kr/bbs/bodo/bbsView.do?menuId=MENU0893&bbsCnId=218321",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kead.or.kr",
+      "tags": [
+        "보도자료",
+        "협약",
+        "안전"
+      ]
+    },
     {
       "agency": "한국수자원공사",
       "type": "공기업",
@@ -1054,6 +1273,18 @@
       ]
     },
     {
+      "agency": "한국장애인고용공단",
+      "type": "준정부기관",
+      "date": "2026-12-11",
+      "title": "한국장애인고용공단, 2026 지역사회공헌 인정제 보건복지부 장관상 수상",
+      "url": "https://www.kead.or.kr/bbs/bodo/bbsView.do?menuId=MENU0893&bbsCnId=218330",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kead.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
       "agency": "한국철도공사",
       "type": "공기업",
       "date": "2026-12-10",
@@ -1395,6 +1626,18 @@
       ]
     },
     {
+      "agency": "국민건강보험공단",
+      "type": "준정부기관",
+      "date": "2026-12-10",
+      "title": "국민건강보험공단, 4년간 폐전기·전자제품 약 200톤 자원순환 … 장관 표창 수상",
+      "url": "https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11015855&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "nhis.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
       "agency": "한국수자원공사",
       "type": "공기업",
       "date": "2026-12-09",
@@ -1706,6 +1949,18 @@
       "url": "https://www.geps.or.kr/notiCommunication_news/44172?curPage=1",
       "source": "기관 공식 보도자료 게시판",
       "officialDomain": "geps.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국철도공사",
+      "type": "공기업",
+      "date": "2026-12-09",
+      "title": "--> 코레일, 철도노조 파업 대비 비상수송체계 돌입",
+      "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=gtV1GyHPhBUWDXOyfhnGfzsC4feuSOUC700JJZNJZWLoBQfMj507amILfejHhw5v?key=911&bbsNo=199&nttNo=27672&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "korail.com",
       "tags": [
         "보도자료"
       ]

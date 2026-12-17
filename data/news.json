@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-17T06:01:43.470238+00:00",
+  "generatedAt": "2026-12-17T13:16:09.387507+00:00",
   "source": "verified official press-release boards only",
   "configuredAgencyCount": 35,
   "totalAgencyCount": 91,
   "successfulAgencyCount": 17,
-  "itemCount": 2078,
+  "itemCount": 2083,
   "health": [
     {
       "agency": "한국전력공사",
@@ -144,7 +144,7 @@
     {
       "agency": "대한무역투자진흥공사",
       "status": "ok",
-      "itemCount": 8
+      "itemCount": 7
     },
     {
       "agency": "한국농수산식품유통공사",
@@ -519,6 +519,67 @@
       "url": "https://www.knoc.co.kr/sub11/sub11_1.jsp?page=1&num=1017&mode=view&field=&text=&bid=NEWS&ses=USERSESSION&psize=12",
       "source": "기관 공식 보도자료 게시판",
       "officialDomain": "knoc.co.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국철도공사",
+      "type": "공기업",
+      "date": "2026-12-17",
+      "title": "--> 코레일, ‘제2회 미래철도 자문위원회’ 개최 새글",
+      "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=h3CD6uv1EvKgCZwQVHvqDCT2Nb8jghNLbsd6Ocd1A8YE4bmFjC184El1kOMdXpDV?key=911&bbsNo=199&nttNo=27713&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "korail.com",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국수력원자력",
+      "type": "공기업",
+      "date": "2026-12-17",
+      "title": "--> 보도 한국수력원자력, \"위험한 곳엔 로봇이 먼저\" AI 로보틱스가 지키는 원전 건설현장 한국수력원자력, \"위험한 곳엔 로봇이 먼저\" AI 로보틱스가 지키는 원전 건설현장 - 5G·LTE 무선망과 연동한 4족 보행로봇, 신한울3,4호기 건설현장서 산업안전 사고대응훈련 실시 - 한국수력원자력(사장 김회천, 이하 한수원)이 16일 경북 울진군 신한울 3·4호기 건설현장에서 AI 로보틱스 기술을 활용한 산업안전 사고대응훈련을 실시했다. 이번 훈련에는 한수원과 시공사, 협력사가 참여했으며, 4... 작성일 : 2026-12-17",
+      "url": "https://www.khnp.co.kr/main/selectBbsNttView.do?key=2289&bbsNo=71&nttNo=78347&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khnp.co.kr",
+      "tags": [
+        "보도자료",
+        "안전"
+      ]
+    },
+    {
+      "agency": "한국남동발전",
+      "type": "공기업",
+      "date": "2026-12-17",
+      "title": "(12.17) KOEN 한국남동발전, 충남 금산군과 함께하는 ‘따뜻한 동...",
+      "url": "https://www.koenergy.kr/kosep/fr/bo/board/view.do?menuCd=FN030905&ntcobSeq=64301",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "koenergy.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국자산관리공사",
+      "type": "준정부기관",
+      "date": "2026-12-17",
+      "title": "캠코, IBK기업은행·한국산업기술진흥원과지방기업 사업재편 지원펀드 조성 협력 새 글",
+      "url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29571&mId=0701030000&ptIdx=282",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kamco.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "공무원연금공단",
+      "type": "준정부기관",
+      "date": "2026-12-17",
+      "title": "공무원연금공단 부산지부, 연금동행단과 고령 고객 편의 등 서비스 개선 논의",
+      "url": "https://www.geps.or.kr/notiCommunication_news/44222?curPage=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "geps.or.kr",
       "tags": [
         "보도자료"
       ]

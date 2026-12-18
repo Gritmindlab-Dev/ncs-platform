@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-17T13:16:09.387507+00:00",
+  "generatedAt": "2026-12-18T05:32:41.143761+00:00",
   "source": "verified official press-release boards only",
   "configuredAgencyCount": 35,
   "totalAgencyCount": 91,
   "successfulAgencyCount": 17,
-  "itemCount": 2083,
+  "itemCount": 2092,
   "health": [
     {
       "agency": "한국전력공사",
@@ -144,7 +144,7 @@
     {
       "agency": "대한무역투자진흥공사",
       "status": "ok",
-      "itemCount": 7
+      "itemCount": 10
     },
     {
       "agency": "한국농수산식품유통공사",
@@ -476,6 +476,55 @@
       ]
     },
     {
+      "agency": "한국철도공사",
+      "type": "공기업",
+      "date": "2026-12-18",
+      "title": "--> 코레일 “국민이 뽑는 올해 최고의 철도 서비스는?” 새글",
+      "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=KqIs6wD88utFScEoiSRuePhDAjpP0QX1xTZrLZIB79VbaXrDjQ9F0klK51F0JM4v?key=911&bbsNo=199&nttNo=27715&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "korail.com",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "주택도시보증공사",
+      "type": "공기업",
+      "date": "2026-12-18",
+      "title": "HUG, 전월세 안심신탁 사업 첫 결실… 제1호 임대차계약 체결",
+      "url": "https://www.khug.or.kr/hug/web/cs/no/csno000006.jsp?id=45&mode=S&currentPage=1&articleId=38830&t_title=게시물 읽기 (HUG, 전월세 안심신탁 사업 첫 결실… 제1호 임대차계약 체결)",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khug.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "주택도시보증공사",
+      "type": "공기업",
+      "date": "2026-12-18",
+      "title": "주택도시보증공사(HUG), 공공데이터 품질인증 2년연속‘최우수’등급 획득",
+      "url": "https://www.khug.or.kr/hug/web/cs/no/csno000006.jsp?id=45&mode=S&currentPage=1&articleId=38829&t_title=게시물 읽기 (주택도시보증공사(HUG), 공공데이터 품질인증 2년연속‘최우수’등급 획득)",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khug.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국장학재단",
+      "type": "준정부기관",
+      "date": "2026-12-18",
+      "title": "[보도자료] 한국장학재단 ‘AI 온이음’, 청소년의 안전한 AI 활용환경 구축 성과 인정 ‘2026 소비자 ESG혁신대상’ 청소년 안전 부문 수상 2026.12.18.",
+      "url": "https://www.kosaf.go.kr/ko/info.do?mode=view&searchStr=&searchType=&page=1&ctgrId1=&ctgrId2=&seqNo=21597&pg=press01_02",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kosaf.go.kr",
+      "tags": [
+        "보도자료",
+        "안전"
+      ]
+    },
+    {
       "agency": "한국수력원자력",
       "type": "공기업",
       "date": "2026-12-17",
@@ -580,6 +629,54 @@
       "url": "https://www.geps.or.kr/notiCommunication_news/44222?curPage=1",
       "source": "기관 공식 보도자료 게시판",
       "officialDomain": "geps.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국자산관리공사",
+      "type": "준정부기관",
+      "date": "2026-12-17",
+      "title": "캠코, IBK기업은행·한국산업기술진흥원과지방기업 사업재편 지원펀드 조성 협력",
+      "url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29571&mId=0701030000&ptIdx=282",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kamco.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "대한무역투자진흥공사",
+      "type": "준정부기관",
+      "date": "2026-12-17",
+      "title": "코트라-코이카, 감사업무 협력으로 해외조직망 운영 투명성 높여【12.17.】",
+      "url": "https://www.kotra.or.kr/module/ntt/unity/selectNttDetailAjax.do?siteSeq=20000002134&bbsSeq=20000026822&pageIndex=1&menuSeq=41000022002&pageMode=B&sitecntntsSeq=20000004864&tabTyCode=dataManage&mngrAt=N&nttSeq=29825",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kotra.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "대한무역투자진흥공사",
+      "type": "준정부기관",
+      "date": "2026-12-17",
+      "title": "코트라, 어플라이드 벤처스와 협력해 K-혁신기업 투자협력 지원【12.16.】",
+      "url": "https://www.kotra.or.kr/module/ntt/unity/selectNttDetailAjax.do?siteSeq=20000002134&bbsSeq=20000026822&pageIndex=1&menuSeq=41000022002&pageMode=B&sitecntntsSeq=20000004864&tabTyCode=dataManage&mngrAt=N&nttSeq=29819",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kotra.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "대한무역투자진흥공사",
+      "type": "준정부기관",
+      "date": "2026-12-17",
+      "title": "인도 인공지능에 2천억 달러 투자, K-하드웨어·제조사에 기회【12.16.】",
+      "url": "https://www.kotra.or.kr/module/ntt/unity/selectNttDetailAjax.do?siteSeq=20000002134&bbsSeq=20000026822&pageIndex=1&menuSeq=41000022002&pageMode=B&sitecntntsSeq=20000004864&tabTyCode=dataManage&mngrAt=N&nttSeq=29818",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kotra.or.kr",
       "tags": [
         "보도자료"
       ]
@@ -1413,6 +1510,18 @@
       "url": "https://www.kead.or.kr/bbs/bodo/bbsView.do?menuId=MENU0893&bbsCnId=218330",
       "source": "기관 공식 보도자료 게시판",
       "officialDomain": "kead.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한전KPS",
+      "type": "공기업",
+      "date": "2026-12-11",
+      "title": "한전KPS, 산업기술진흥 유공기관 대통령 표창 2026-12-11",
+      "url": "https://www.kps.co.kr/web/Board/49422/detailView.do?pageIndex=1&menu=2468",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kps.co.kr",
       "tags": [
         "보도자료"
       ]

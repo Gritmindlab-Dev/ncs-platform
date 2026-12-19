@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-19T12:20:27.063787+00:00",
+  "generatedAt": "2026-12-19T17:14:44.408912+00:00",
   "source": "verified official press-release boards only",
   "configuredAgencyCount": 35,
   "totalAgencyCount": 91,
-  "successfulAgencyCount": 16,
+  "successfulAgencyCount": 17,
   "itemCount": 2109,
   "health": [
     {
@@ -173,8 +173,8 @@
     },
     {
       "agency": "건강보험심사평가원",
-      "status": "error",
-      "message": "GET 실패: <urlopen error timed out>"
+      "status": "ok",
+      "itemCount": 10
     },
     {
       "agency": "공무원연금공단",

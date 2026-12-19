@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-18T13:01:07.981732+00:00",
+  "generatedAt": "2026-12-19T05:26:22.235059+00:00",
   "source": "verified official press-release boards only",
   "configuredAgencyCount": 35,
   "totalAgencyCount": 91,
-  "successfulAgencyCount": 13,
-  "itemCount": 2102,
+  "successfulAgencyCount": 15,
+  "itemCount": 2109,
   "health": [
     {
       "agency": "한국전력공사",
@@ -58,8 +58,8 @@
     },
     {
       "agency": "한국수력원자력",
-      "status": "ok",
-      "itemCount": 10
+      "status": "error",
+      "message": "GET 실패: <urlopen error timed out>"
     },
     {
       "agency": "한국남동발전",
@@ -88,8 +88,8 @@
     },
     {
       "agency": "국민건강보험공단",
-      "status": "error",
-      "message": "GET 실패: <urlopen error timed out>"
+      "status": "ok",
+      "itemCount": 10
     },
     {
       "agency": "국민연금공단",
@@ -118,8 +118,8 @@
     },
     {
       "agency": "기술보증기금",
-      "status": "error",
-      "message": "GET 실패: <urlopen error timed out>"
+      "status": "ok",
+      "itemCount": 10
     },
     {
       "agency": "예금보험공사",
@@ -293,8 +293,8 @@
     },
     {
       "agency": "한국관광공사",
-      "status": "error",
-      "message": "게시판 구조에서 항목을 찾지 못함 (규칙 재확인 필요)"
+      "status": "ok",
+      "itemCount": 15
     },
     {
       "agency": "한국광해광업공단",
@@ -645,6 +645,54 @@
       "tags": [
         "보도자료",
         "청년"
+      ]
+    },
+    {
+      "agency": "기술보증기금",
+      "type": "준정부기관",
+      "date": "2026-12-18",
+      "title": "기보, 부산 지역사회와 함께 꼬마과학자 키워",
+      "url": "https://www.kibo.or.kr/main/board/boardType05.do?mode=view&articleNo=68995&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kibo.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국자산관리공사",
+      "type": "준정부기관",
+      "date": "2026-12-18",
+      "title": "캠코, 1,136억 원 규모 압류재산 922건 공매",
+      "url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29589&mId=0701030000&ptIdx=282",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kamco.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국자산관리공사",
+      "type": "준정부기관",
+      "date": "2026-12-18",
+      "title": "새출발기금 채무조정 신청 현황(’26.11월말 기준)",
+      "url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29588&mId=0701030000&ptIdx=282",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kamco.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국자산관리공사",
+      "type": "준정부기관",
+      "date": "2026-12-18",
+      "title": "캠코, 온비드 자원순환 서비스 전국 확대... ‘온비드 탄소공감 캠페인’ 실시",
+      "url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29587&mId=0701030000&ptIdx=282",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kamco.or.kr",
+      "tags": [
+        "보도자료"
       ]
     },
     {
@@ -1233,6 +1281,30 @@
       ]
     },
     {
+      "agency": "기술보증기금",
+      "type": "준정부기관",
+      "date": "2026-12-15",
+      "title": "기보, 국가AI전략위와 부산 중소기업 AI 혁신-성장 방안 논의",
+      "url": "https://www.kibo.or.kr/main/board/boardType05.do?mode=view&articleNo=68994&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kibo.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "기술보증기금",
+      "type": "준정부기관",
+      "date": "2026-12-15",
+      "title": "기보, 고양시와 손잡고 일산테크노밸리 입주기업 금융지원",
+      "url": "https://www.kibo.or.kr/main/board/boardType05.do?mode=view&articleNo=68993&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kibo.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
       "agency": "한국철도공사",
       "type": "공기업",
       "date": "2026-12-14",
@@ -1436,6 +1508,18 @@
       "url": "https://www.kotra.or.kr/module/ntt/unity/selectNttDetailAjax.do?siteSeq=20000002134&bbsSeq=20000026822&pageIndex=1&menuSeq=41000022002&pageMode=B&sitecntntsSeq=20000004864&tabTyCode=dataManage&mngrAt=N&nttSeq=29811",
       "source": "기관 공식 보도자료 게시판",
       "officialDomain": "kotra.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "기술보증기금",
+      "type": "준정부기관",
+      "date": "2026-12-14",
+      "title": "기보 유철근 상임감사, 공공기관 감사인대회 최고감사인상 수상",
+      "url": "https://www.kibo.or.kr/main/board/boardType05.do?mode=view&articleNo=68992&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kibo.or.kr",
       "tags": [
         "보도자료"
       ]

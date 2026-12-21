@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-21T05:49:24.215372+00:00",
+  "generatedAt": "2026-12-21T15:32:53.649746+00:00",
   "source": "verified official press-release boards only",
   "configuredAgencyCount": 35,
   "totalAgencyCount": 91,
-  "successfulAgencyCount": 17,
-  "itemCount": 2118,
+  "successfulAgencyCount": 18,
+  "itemCount": 2130,
   "health": [
     {
       "agency": "한국전력공사",
@@ -118,8 +118,8 @@
     },
     {
       "agency": "기술보증기금",
-      "status": "error",
-      "message": "GET 실패: <urlopen error timed out>"
+      "status": "ok",
+      "itemCount": 10
     },
     {
       "agency": "예금보험공사",
@@ -561,6 +561,127 @@
       "url": "https://knto.or.kr/pressRelease/551000?srchCtgry=&srchStdg=&fieldTy=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
       "source": "기관 공식 보도자료 게시판",
       "officialDomain": "knto.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국철도공사",
+      "type": "공기업",
+      "date": "2026-12-21",
+      "title": "--> 코레일 광역철도, 개통 52년 만에 ‘운송수입 1조원 시대’ 새글",
+      "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=0NCloS1M4cZ4vd4zGFp5OafkuGTffdgUt9awPMLoek4m9gCujJG3xeWOaiZOml73?key=911&bbsNo=199&nttNo=27746&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "korail.com",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "주택도시보증공사",
+      "type": "공기업",
+      "date": "2026-12-21",
+      "title": "주택도시보증공사(HUG), 2026년 종합청렴도 3등급 달성",
+      "url": "https://www.khug.or.kr/hug/web/cs/no/csno000006.jsp?id=45&mode=S&currentPage=1&articleId=38838&t_title=게시물 읽기 (주택도시보증공사(HUG), 2026년 종합청렴도 3등급 달성)",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khug.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국자산관리공사",
+      "type": "준정부기관",
+      "date": "2026-12-21",
+      "title": "캠코, 「양주시 옥정2동 행정복지센터」 착공... 주민 생활 편의 높인다",
+      "url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29594&mId=0701030000&ptIdx=282",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kamco.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국자산관리공사",
+      "type": "준정부기관",
+      "date": "2026-12-21",
+      "title": "캠코, ‘부산 교육메세나탑’ 12년 연속 수상",
+      "url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29591&mId=0701030000&ptIdx=282",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kamco.or.kr",
+      "tags": [
+        "보도자료",
+        "교육"
+      ]
+    },
+    {
+      "agency": "대한무역투자진흥공사",
+      "type": "준정부기관",
+      "date": "2026-12-21",
+      "title": "언어·문화의 벽 넘은 해외 취업 도전기 코트라, 해외취업 성공사례 생생한 영상...",
+      "url": "https://www.kotra.or.kr/module/ntt/unity/selectNttDetailAjax.do?siteSeq=20000002134&bbsSeq=20000026822&pageIndex=1&menuSeq=41000022002&pageMode=B&sitecntntsSeq=20000004864&tabTyCode=dataManage&mngrAt=N&nttSeq=29835",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kotra.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "대한무역투자진흥공사",
+      "type": "준정부기관",
+      "date": "2026-12-21",
+      "title": "빅테크 인공지능 전력 수요로 미국 원전 투자 급증세 K-원전 기기, 미국 원전...",
+      "url": "https://www.kotra.or.kr/module/ntt/unity/selectNttDetailAjax.do?siteSeq=20000002134&bbsSeq=20000026822&pageIndex=1&menuSeq=41000022002&pageMode=B&sitecntntsSeq=20000004864&tabTyCode=dataManage&mngrAt=N&nttSeq=29834",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kotra.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "대한무역투자진흥공사",
+      "type": "준정부기관",
+      "date": "2026-12-21",
+      "title": "수출바우처, 기업에 맞추고 시장은 넓힌다【12.21.】",
+      "url": "https://www.kotra.or.kr/module/ntt/unity/selectNttDetailAjax.do?siteSeq=20000002134&bbsSeq=20000026822&pageIndex=1&menuSeq=41000022002&pageMode=B&sitecntntsSeq=20000004864&tabTyCode=dataManage&mngrAt=N&nttSeq=29833",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kotra.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "대한무역투자진흥공사",
+      "type": "준정부기관",
+      "date": "2026-12-21",
+      "title": "코트라, 램리서치와 반도체 소부장‧딥테크 분야 협력 본격화【12.18.】",
+      "url": "https://www.kotra.or.kr/module/ntt/unity/selectNttDetailAjax.do?siteSeq=20000002134&bbsSeq=20000026822&pageIndex=1&menuSeq=41000022002&pageMode=B&sitecntntsSeq=20000004864&tabTyCode=dataManage&mngrAt=N&nttSeq=29832",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kotra.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "대한무역투자진흥공사",
+      "type": "준정부기관",
+      "date": "2026-12-21",
+      "title": "중국 현지에서 본 대한 수입 구조 중국 수요 변화에 맞춰 수출품 다변화해야【1...",
+      "url": "https://www.kotra.or.kr/module/ntt/unity/selectNttDetailAjax.do?siteSeq=20000002134&bbsSeq=20000026822&pageIndex=1&menuSeq=41000022002&pageMode=B&sitecntntsSeq=20000004864&tabTyCode=dataManage&mngrAt=N&nttSeq=29831",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kotra.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "대한무역투자진흥공사",
+      "type": "준정부기관",
+      "date": "2026-12-21",
+      "title": "한-페루 순풍 타고, 조선산업 ‘상생의 닻’ 올린다 코트라, 정상 방문 연계 ...",
+      "url": "https://www.kotra.or.kr/module/ntt/unity/selectNttDetailAjax.do?siteSeq=20000002134&bbsSeq=20000026822&pageIndex=1&menuSeq=41000022002&pageMode=B&sitecntntsSeq=20000004864&tabTyCode=dataManage&mngrAt=N&nttSeq=29830",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kotra.or.kr",
       "tags": [
         "보도자료"
       ]
@@ -1634,6 +1755,30 @@
       "url": "https://www.kibo.or.kr/main/board/boardType05.do?mode=view&articleNo=68992&article.offset=0&articleLimit=10",
       "source": "기관 공식 보도자료 게시판",
       "officialDomain": "kibo.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국철도공사",
+      "type": "공기업",
+      "date": "2026-12-14",
+      "title": "--> 1호선 방학역 인근 이삿짐 사다리차 전도 복구 완료, 전동열차 운행 재개 (최종)",
+      "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=0NCloS1M4cZ4vd4zGFp5OafkuGTffdgUt9awPMLoek4m9gCujJG3xeWOaiZOml73?key=911&bbsNo=199&nttNo=27703&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "korail.com",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국철도공사",
+      "type": "공기업",
+      "date": "2026-12-14",
+      "title": "--> 경원선 방학~창동역 구간 이삿짐 사다리차 전도로 전동열차 운행 차질(1보)",
+      "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=0NCloS1M4cZ4vd4zGFp5OafkuGTffdgUt9awPMLoek4m9gCujJG3xeWOaiZOml73?key=911&bbsNo=199&nttNo=27701&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "korail.com",
       "tags": [
         "보도자료"
       ]

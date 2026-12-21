@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-20T12:26:41.723905+00:00",
+  "generatedAt": "2026-12-21T05:49:24.215372+00:00",
   "source": "verified official press-release boards only",
   "configuredAgencyCount": 35,
   "totalAgencyCount": 91,
-  "successfulAgencyCount": 18,
-  "itemCount": 2110,
+  "successfulAgencyCount": 17,
+  "itemCount": 2118,
   "health": [
     {
       "agency": "한국전력공사",
@@ -118,8 +118,8 @@
     },
     {
       "agency": "기술보증기금",
-      "status": "ok",
-      "itemCount": 10
+      "status": "error",
+      "message": "GET 실패: <urlopen error timed out>"
     },
     {
       "agency": "예금보험공사",
@@ -463,6 +463,108 @@
     }
   ],
   "items": [
+    {
+      "agency": "주택도시보증공사",
+      "type": "공기업",
+      "date": "2026-12-21",
+      "title": "주택도시보증공사(HUG), 8개 대학과 도시재생 전문인력 양성 업무협약 체결",
+      "url": "https://www.khug.or.kr/hug/web/cs/no/csno000006.jsp?id=45&mode=S&currentPage=1&articleId=38836&t_title=게시물 읽기 (주택도시보증공사(HUG), 8개 대학과 도시재생 전문인력 양성 업무협약 체결)",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khug.or.kr",
+      "tags": [
+        "보도자료",
+        "협약"
+      ]
+    },
+    {
+      "agency": "한국수력원자력",
+      "type": "공기업",
+      "date": "2026-12-21",
+      "title": "--> 보도 한국수력원자력, 위기관리 매뉴얼 경진대회 대통령상 수상 한국수력원자력, 위기관리 매뉴얼 경진대회 대통령상 수상 - 정보시스템 재난 대비 매뉴얼의 우수성과 현장 대응 역량 인정 받아 - 한국수력원자력(사장 김회천, 이하 한수원)이 지난 15일 행정안전부 주관 ‘2026년 위기관리 매뉴얼 우수사례 경진대회’에서 최우수상인 대통령상을 수상했다. 이번 경진대회에는 1차 예선심사를 통과한 12개 지자체 및 공공기관이 참가해 다양한 재난 유형에 ... 작성일 : 2026-12-21",
+      "url": "https://www.khnp.co.kr/main/selectBbsNttView.do?key=2289&bbsNo=71&nttNo=78410&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khnp.co.kr",
+      "tags": [
+        "보도자료",
+        "안전"
+      ]
+    },
+    {
+      "agency": "국민건강보험공단",
+      "type": "준정부기관",
+      "date": "2026-12-21",
+      "title": "국민건강보험공단, 「5개 의약단체」 간담회 개최",
+      "url": "https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11016080&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "nhis.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국장학재단",
+      "type": "준정부기관",
+      "date": "2026-12-21",
+      "title": "[보도자료] 피아니스트가 만든 공연기획 서비스 ‘큐로디’ 2027년 1월 출시 예정 2026.12.21.",
+      "url": "https://www.kosaf.go.kr/ko/info.do?mode=view&searchStr=&searchType=&page=1&ctgrId1=&ctgrId2=&seqNo=21599&pg=press01_02",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kosaf.go.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국자산관리공사",
+      "type": "준정부기관",
+      "date": "2026-12-21",
+      "title": "캠코, ‘부산 교육메세나탑’ 12년 연속 수상 새 글",
+      "url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29591&mId=0701030000&ptIdx=282",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kamco.or.kr",
+      "tags": [
+        "보도자료",
+        "교육"
+      ]
+    },
+    {
+      "agency": "한국전기안전공사",
+      "type": "준정부기관",
+      "date": "2026-12-21",
+      "title": "한국전기안전공사, 교육부와 손잡고 미래 전기안전 인재 양성",
+      "url": "https://www.kesco.or.kr/bbs/selectBbs.do?bbs_code=MKB00002&bbs_seq=172361&currentPage=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kesco.or.kr",
+      "tags": [
+        "보도자료",
+        "인재",
+        "교육",
+        "안전"
+      ]
+    },
+    {
+      "agency": "한국산림복지진흥원",
+      "type": "준정부기관",
+      "date": "2026-12-21",
+      "title": "숲체험 어르신 삶의 질 35.5점 상승, 어르신 332명 분석결과 정신건강 도움",
+      "url": "https://www.fowi.or.kr/user/bbs/bbsView.do?bbsManageId=23&bbsId=9429",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "fowi.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국관광공사",
+      "type": "준정부기관",
+      "date": "2026-12-21",
+      "title": "한국관광공사, 日 아이돌 ‘큐티스트리트’와 방한 열기 잇는다",
+      "url": "https://knto.or.kr/pressRelease/551000?srchCtgry=&srchStdg=&fieldTy=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "knto.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
     {
       "agency": "예금보험공사",
       "type": "기타공공기관",

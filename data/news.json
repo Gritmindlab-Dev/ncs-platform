@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-21T15:32:53.649746+00:00",
+  "generatedAt": "2026-12-22T06:55:13.253314+00:00",
   "source": "verified official press-release boards only",
   "configuredAgencyCount": 35,
   "totalAgencyCount": 91,
-  "successfulAgencyCount": 18,
-  "itemCount": 2130,
+  "successfulAgencyCount": 15,
+  "itemCount": 2140,
   "health": [
     {
       "agency": "한국전력공사",
@@ -19,7 +19,7 @@
     {
       "agency": "한국도로공사",
       "status": "error",
-      "message": "GET 실패: <urlopen error timed out>"
+      "message": "게시판 구조에서 항목을 찾지 못함 (규칙 재확인 필요)"
     },
     {
       "agency": "한국철도공사",
@@ -58,8 +58,8 @@
     },
     {
       "agency": "한국수력원자력",
-      "status": "ok",
-      "itemCount": 10
+      "status": "error",
+      "message": "GET 실패: <urlopen error timed out>"
     },
     {
       "agency": "한국남동발전",
@@ -143,8 +143,8 @@
     },
     {
       "agency": "대한무역투자진흥공사",
-      "status": "ok",
-      "itemCount": 10
+      "status": "error",
+      "message": "GET 실패: <urlopen error timed out>"
     },
     {
       "agency": "한국농수산식품유통공사",
@@ -178,8 +178,8 @@
     },
     {
       "agency": "공무원연금공단",
-      "status": "ok",
-      "itemCount": 10
+      "status": "error",
+      "message": "GET 실패: <urlopen error timed out>"
     },
     {
       "agency": "정보통신기획평가원",
@@ -219,7 +219,7 @@
     {
       "agency": "한국해양교통안전공단",
       "status": "error",
-      "message": "게시판 구조에서 항목을 찾지 못함 (규칙 재확인 필요)"
+      "message": "GET 실패: <urlopen error timed out>"
     },
     {
       "agency": "한전KDN",
@@ -463,6 +463,104 @@
     }
   ],
   "items": [
+    {
+      "agency": "한국철도공사",
+      "type": "공기업",
+      "date": "2026-12-22",
+      "title": "--> 코레일, ‘부산역 주차빌딩’ 개발사업 민간사업자 공모 새글",
+      "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=XTA1HgpSuTyQGYkpUSBIl1Uu9FdbPhWyTJOsAgaHBmBLf3eTj2UpbaxhDp9mBAi1?key=911&bbsNo=199&nttNo=27747&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "korail.com",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국남동발전",
+      "type": "공기업",
+      "date": "2026-12-22",
+      "title": "(12.21) KOEN 한국남동발전, AI 실험실로 누구나 개발자가 된다",
+      "url": "https://www.koenergy.kr/kosep/fr/bo/board/view.do?menuCd=FN030905&ntcobSeq=64304",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "koenergy.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국남동발전",
+      "type": "공기업",
+      "date": "2026-12-22",
+      "title": "(12.21) KOEN 한국남동발전, 국내 최대규모 ‘해남 태양광 발전사...",
+      "url": "https://www.koenergy.kr/kosep/fr/bo/board/view.do?menuCd=FN030905&ntcobSeq=64303",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "koenergy.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국장학재단",
+      "type": "준정부기관",
+      "date": "2026-12-22",
+      "title": "[보도자료] 한국장학재단, 집배원과 함께 교육급여 바우처 미신청자 3,273명 찾아냈다 2026.12.22.",
+      "url": "https://www.kosaf.go.kr/ko/info.do?mode=view&searchStr=&searchType=&page=1&ctgrId1=&ctgrId2=&seqNo=21605&pg=press01_02",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kosaf.go.kr",
+      "tags": [
+        "보도자료",
+        "교육"
+      ]
+    },
+    {
+      "agency": "한국장학재단",
+      "type": "준정부기관",
+      "date": "2026-12-22",
+      "title": "[보도자료] 한국장학재단 부산청년창업센터 입주기업 Well calm(웰캄), 모두의 창업 2기 2라운드 진출 2026.12.22.",
+      "url": "https://www.kosaf.go.kr/ko/info.do?mode=view&searchStr=&searchType=&page=1&ctgrId1=&ctgrId2=&seqNo=21604&pg=press01_02",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kosaf.go.kr",
+      "tags": [
+        "보도자료",
+        "청년"
+      ]
+    },
+    {
+      "agency": "기술보증기금",
+      "type": "준정부기관",
+      "date": "2026-12-22",
+      "title": "기술보증기금 인사발령",
+      "url": "https://www.kibo.or.kr/main/board/boardType05.do?mode=view&articleNo=69045&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kibo.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국자산관리공사",
+      "type": "준정부기관",
+      "date": "2026-12-22",
+      "title": "캠코, 세종국책연구단지 제2연구청사 착공식 개최 새 글",
+      "url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29605&mId=0701030000&ptIdx=282",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kamco.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국관광공사",
+      "type": "준정부기관",
+      "date": "2026-12-22",
+      "title": "한국관광공사-KOTRA 해외 조직망 감사 협력체계 강화",
+      "url": "https://knto.or.kr/pressRelease/551009?srchCtgry=&srchStdg=&fieldTy=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "knto.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
     {
       "agency": "주택도시보증공사",
       "type": "공기업",
@@ -1535,6 +1633,30 @@
       "url": "https://www.kibo.or.kr/main/board/boardType05.do?mode=view&articleNo=68993&article.offset=0&articleLimit=10",
       "source": "기관 공식 보도자료 게시판",
       "officialDomain": "kibo.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국철도공사",
+      "type": "공기업",
+      "date": "2026-12-15",
+      "title": "--> 코레일, ‘공공기관 종합청렴도 평가’ 2등급 달성",
+      "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=XTA1HgpSuTyQGYkpUSBIl1Uu9FdbPhWyTJOsAgaHBmBLf3eTj2UpbaxhDp9mBAi1?key=911&bbsNo=199&nttNo=27707&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "korail.com",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국철도공사",
+      "type": "공기업",
+      "date": "2026-12-15",
+      "title": "--> 고속철도 통합 100일, 좌석은 더 넉넉하게 예매는 더 간편하게, 혜택은 더 크게",
+      "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=XTA1HgpSuTyQGYkpUSBIl1Uu9FdbPhWyTJOsAgaHBmBLf3eTj2UpbaxhDp9mBAi1?key=911&bbsNo=199&nttNo=27706&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "korail.com",
       "tags": [
         "보도자료"
       ]

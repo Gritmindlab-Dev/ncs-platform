@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-23T06:09:59.971333+00:00",
+  "generatedAt": "2026-12-23T13:59:28.506075+00:00",
   "source": "verified official press-release boards only",
   "configuredAgencyCount": 35,
   "totalAgencyCount": 91,
   "successfulAgencyCount": 17,
-  "itemCount": 2171,
+  "itemCount": 2180,
   "health": [
     {
       "agency": "한국전력공사",
@@ -118,8 +118,8 @@
     },
     {
       "agency": "기술보증기금",
-      "status": "ok",
-      "itemCount": 10
+      "status": "error",
+      "message": "GET 실패: <urlopen error timed out>"
     },
     {
       "agency": "예금보험공사",
@@ -128,8 +128,8 @@
     },
     {
       "agency": "한국자산관리공사",
-      "status": "error",
-      "message": "GET 실패: <urlopen error timed out>"
+      "status": "ok",
+      "itemCount": 10
     },
     {
       "agency": "한국가스안전공사",
@@ -654,6 +654,104 @@
       "url": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=12014&pageIndex=1&pageIndex2=1",
       "source": "기관 공식 보도자료 게시판",
       "officialDomain": "hira.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국철도공사",
+      "type": "공기업",
+      "date": "2026-12-23",
+      "title": "--> “타고 싶은 열차 댓글로 남기면 ‘관광열차 이용권’ 드려요” 새글",
+      "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=kkla2Fgq1U9L6nPW2JnlZxNGkHmD1BJZj63FRhLYlVNaYZSaj6OtVTdXJgmavj9J?key=911&bbsNo=199&nttNo=27753&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "korail.com",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국수력원자력",
+      "type": "공기업",
+      "date": "2026-12-23",
+      "title": "--> 보도 EU 집행위, 체코 정부의 두코바니 신규 원전 2기 국가보조금 지원계획 최종 승인 EU 집행위, 체코 정부의 두코바니 신규 원전 2기 국가보조금 지원계획 최종 승인 - 기존 1기에서 2기로 국가보조금 승인 확대… 안정적 사업 추진 기반 강화 - - EPC 공급사 선정 절차의 EU 공공조달 규정 부합 확인… 한수원 수주 정당성 재입증 - 한국수력원자력(이하 한수원)은 유럽연합(EU) 집행위원회가 현지 시간 22일 체코 정부의 두코바니 신규 원전 2기(5,6호기) 건설 및 운영을 위한 국가보조금... 작성일 : 2026-12-23",
+      "url": "https://www.khnp.co.kr/main/selectBbsNttView.do?key=2289&bbsNo=71&nttNo=78400&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khnp.co.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국수력원자력",
+      "type": "공기업",
+      "date": "2026-12-23",
+      "title": "--> 보도 한국수력원자력, 체코 두코바니 신규원전 보조기기 최초 입찰 개시 한국수력원자력, 체코 두코바니 신규원전 보조기기 최초 입찰 개시 - 건설 계약 체결 이후 본격적인 기자재 조달 단계 진입 - 한국수력원자력(사장 김회천, 이하 한수원)이 23일 체코 두코바니 신규원전 보조기기 최초 입찰 사전공고를 시작했다. 사전공고는 입찰의 첫 번째 단계로 공급자들이 입찰을 준비할 수 있도록 관련 정보를 미리 공개하는 절차다. 한수원은 사전공고를 거쳐 내년 1월 보조기기 최초 입찰 공고를 할 예정이다. 이... 작성일 : 2026-12-23",
+      "url": "https://www.khnp.co.kr/main/selectBbsNttView.do?key=2289&bbsNo=71&nttNo=78433&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khnp.co.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국수력원자력",
+      "type": "공기업",
+      "date": "2026-12-23",
+      "title": "--> 보도 한국수력원자력, 성주 소성리 주민태양광 사업 착공...주민과 30년 수익 공유 한국수력원자력, 성주 소성리 주민태양광 사업 착공...주민과 30년 수익 공유 - 3.5MW 내외 규모 태양광발전소 건설… 2027년 하반기 준공 목표 - - 30년간 발전 수익 조합 통해 마을과 공유… 무사고 안전 시공 다짐 - 한국수력원자력(사장 김회천, 이하 한수원)이 경북 성주군 소성리 일원에 주민 참여형 태양광발전소를 건설한다. 발전소는 3.5MW 내외 규모로 조성되며, 준공 후 30년간 발전 수익을 마을... 작성일 : 2026-12-23",
+      "url": "https://www.khnp.co.kr/main/selectBbsNttView.do?key=2289&bbsNo=71&nttNo=78399&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khnp.co.kr",
+      "tags": [
+        "보도자료",
+        "안전"
+      ]
+    },
+    {
+      "agency": "한국자산관리공사",
+      "type": "준정부기관",
+      "date": "2026-12-23",
+      "title": "2027년에도 새출발기금은 중단없이 계속됩니다 새 글",
+      "url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29612&mId=0701030000&ptIdx=282",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kamco.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국자산관리공사",
+      "type": "준정부기관",
+      "date": "2026-12-23",
+      "title": "캠코, ‘청년 드림(Dream) 공간’ 개소... 유휴 국유재산을 청년의 새로운 기회 공간으로 새 글",
+      "url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29610&mId=0701030000&ptIdx=282",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kamco.or.kr",
+      "tags": [
+        "보도자료",
+        "청년"
+      ]
+    },
+    {
+      "agency": "건강보험심사평가원",
+      "type": "준정부기관",
+      "date": "2026-12-23",
+      "title": "2026년 제10차 중증(암)질환심의위원회 심의결과 공개",
+      "url": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=12018&pageIndex=1&pageIndex2=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "hira.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국관광공사",
+      "type": "준정부기관",
+      "date": "2026-12-23",
+      "title": "한국관광공사 노사, 지역 취약계층에 따뜻한 성탄 선물 전달",
+      "url": "https://knto.or.kr/pressRelease/551015?srchCtgry=&srchStdg=&fieldTy=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "knto.or.kr",
       "tags": [
         "보도자료"
       ]
@@ -1786,6 +1884,18 @@
       "date": "2026-12-16",
       "title": "한전KPS, 브라질·UAE·루마니아 넘어 체코까지 글로벌 원전정비 시장 절대강자로 자리매김 2026-12-16",
       "url": "https://www.kps.co.kr/web/Board/49425/detailView.do?pageIndex=1&menu=2468",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kps.co.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한전KPS",
+      "type": "공기업",
+      "date": "2026-12-16",
+      "title": "한전KPS, 권익위 주관 종합청렴도 우수등급 달성 2026-12-16",
+      "url": "https://www.kps.co.kr/web/Board/49431/detailView.do?pageIndex=1&menu=2468",
       "source": "기관 공식 보도자료 게시판",
       "officialDomain": "kps.co.kr",
       "tags": [

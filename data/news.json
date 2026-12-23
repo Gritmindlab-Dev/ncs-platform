@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-22T19:28:18.086907+00:00",
+  "generatedAt": "2026-12-23T06:09:59.971333+00:00",
   "source": "verified official press-release boards only",
   "configuredAgencyCount": 35,
   "totalAgencyCount": 91,
   "successfulAgencyCount": 17,
-  "itemCount": 2153,
+  "itemCount": 2171,
   "health": [
     {
       "agency": "한국전력공사",
@@ -118,8 +118,8 @@
     },
     {
       "agency": "기술보증기금",
-      "status": "error",
-      "message": "GET 실패: <urlopen error timed out>"
+      "status": "ok",
+      "itemCount": 10
     },
     {
       "agency": "예금보험공사",
@@ -128,8 +128,8 @@
     },
     {
       "agency": "한국자산관리공사",
-      "status": "ok",
-      "itemCount": 10
+      "status": "error",
+      "message": "GET 실패: <urlopen error timed out>"
     },
     {
       "agency": "한국가스안전공사",
@@ -463,6 +463,201 @@
     }
   ],
   "items": [
+    {
+      "agency": "한국철도공사",
+      "type": "공기업",
+      "date": "2026-12-23",
+      "title": "--> “기차로 한국의 겨울 만끽”…코레일, 외국인 맞춤 여행 추천 새글",
+      "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=ng8Vf5ZSlzYm88G4xfO8gwmdW92ui5OwjSR1cy176BPMj7rKjIdUBQc8GvJ34yd9?key=911&bbsNo=199&nttNo=27751&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "korail.com",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "주택도시보증공사",
+      "type": "공기업",
+      "date": "2026-12-23",
+      "title": "주택도시보증공사(HUG), 공기업 최초 부정행위 방지경영시스템(ISO 3 ...",
+      "url": "https://www.khug.or.kr/hug/web/cs/no/csno000006.jsp?id=45&mode=S&currentPage=1&articleId=38852&t_title=게시물 읽기 (주택도시보증공사(HUG), 공기업 최초 부정행위 방지경영시스템(ISO 37003) 인증 취득)",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khug.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "주택도시보증공사",
+      "type": "공기업",
+      "date": "2026-12-23",
+      "title": "주택도시보증공사(HUG), 2026년 「혁신의 날」 개최",
+      "url": "https://www.khug.or.kr/hug/web/cs/no/csno000006.jsp?id=45&mode=S&currentPage=1&articleId=38848&t_title=게시물 읽기 (주택도시보증공사(HUG), 2026년 「혁신의 날」 개최)",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khug.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "주택도시보증공사",
+      "type": "공기업",
+      "date": "2026-12-23",
+      "title": "HUG, AX 원년 선포... AI 대전환 본격 추진",
+      "url": "https://www.khug.or.kr/hug/web/cs/no/csno000006.jsp?id=45&mode=S&currentPage=1&articleId=38847&t_title=게시물 읽기 (HUG, AX 원년 선포... AI 대전환 본격 추진)",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khug.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "주택도시보증공사",
+      "type": "공기업",
+      "date": "2026-12-23",
+      "title": "임대리츠 금리부담 낮춰 수도권 임대주택 공급 확대 지원",
+      "url": "https://www.khug.or.kr/hug/web/cs/no/csno000006.jsp?id=45&mode=S&currentPage=1&articleId=38846&t_title=게시물 읽기 (임대리츠 금리부담 낮춰 수도권 임대주택 공급 확대 지원)",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khug.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "주택도시보증공사",
+      "type": "공기업",
+      "date": "2026-12-23",
+      "title": "주택도시보증공사, 2026년 국토교통부 산하 공공기관 공직복무관리 우수기 ...",
+      "url": "https://www.khug.or.kr/hug/web/cs/no/csno000006.jsp?id=45&mode=S&currentPage=1&articleId=38845&t_title=게시물 읽기 (주택도시보증공사, 2026년 국토교통부 산하 공공기관 공직복무관리 우수기관 선정)",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khug.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "주택도시보증공사",
+      "type": "공기업",
+      "date": "2026-12-23",
+      "title": "HUG 2026년도 임금 및 단체협약체결",
+      "url": "https://www.khug.or.kr/hug/web/cs/no/csno000006.jsp?id=45&mode=S&currentPage=1&articleId=38844&t_title=게시물 읽기 (HUG 2026년도 임금 및 단체협약체결)",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khug.or.kr",
+      "tags": [
+        "보도자료",
+        "협약"
+      ]
+    },
+    {
+      "agency": "한국수력원자력",
+      "type": "공기업",
+      "date": "2026-12-23",
+      "title": "--> 보도 충남 서천군 지역 지진에 의한 원전 영향 없어 충남 서천군 지역 지진에 의한 원전 영향 없어 - 충남 서천군 동쪽 9km 지역, 규모 3.6 지진 발생 관련 - 한국수력원자력은 22일 오후 11시 58분경 충남 서천군 동쪽 9km 지역에서 발생한 규모 3.6 지진과 관련해 원자력발전소에 미친 영향은 없다고 밝혔다. 현재 가동 중인 모든 원전은 정상 운전중이며, 이들 원전에서 계측된 지진 계측값은 지진 경보 설정값(0.01g) 미만인 것으로 확인됐다. <... 작성일 : 2026-12-23",
+      "url": "https://www.khnp.co.kr/main/selectBbsNttView.do?key=2289&bbsNo=71&nttNo=78398&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khnp.co.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "국민건강보험공단",
+      "type": "준정부기관",
+      "date": "2026-12-23",
+      "title": "국민건강보험공단, ‘건강보험료 및 납부내역을 확인하세요’ 사칭 메일 주의!",
+      "url": "https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11016135&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "nhis.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "국민건강보험공단",
+      "type": "준정부기관",
+      "date": "2026-12-23",
+      "title": "국민건강보험공단, 시민 발걸음 모아 5년간 2,840만 원 기부",
+      "url": "https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11016132&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "nhis.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국장학재단",
+      "type": "준정부기관",
+      "date": "2026-12-23",
+      "title": "[보도자료] 12-23(수)[보도자료] 한국장학재단, 2026 대한민국 인재상 시상식 개최 2026.12.23.",
+      "url": "https://www.kosaf.go.kr/ko/info.do?mode=view&searchStr=&searchType=&page=1&ctgrId1=&ctgrId2=&seqNo=21606&pg=press01_02",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kosaf.go.kr",
+      "tags": [
+        "보도자료",
+        "인재"
+      ]
+    },
+    {
+      "agency": "한국전기안전공사",
+      "type": "준정부기관",
+      "date": "2026-12-23",
+      "title": "AI로 만든 전기안전 영상, 130만 뷰 돌파 …공공홍보의 새로운 가능성",
+      "url": "https://www.kesco.or.kr/bbs/selectBbs.do?bbs_code=MKB00002&bbs_seq=172370&currentPage=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kesco.or.kr",
+      "tags": [
+        "보도자료",
+        "안전"
+      ]
+    },
+    {
+      "agency": "건강보험심사평가원",
+      "type": "준정부기관",
+      "date": "2026-12-23",
+      "title": "심평원 경기남부본부, 연말연시 맞아 여주 천사들의 집에 사랑나눔 실천",
+      "url": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=12017&pageIndex=1&pageIndex2=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "hira.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "건강보험심사평가원",
+      "type": "준정부기관",
+      "date": "2026-12-23",
+      "title": "홍승권 심평원장, “소통과 자율 중심으로 신뢰받는 심사체계 만들겠다”",
+      "url": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=12016&pageIndex=1&pageIndex2=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "hira.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "건강보험심사평가원",
+      "type": "준정부기관",
+      "date": "2026-12-23",
+      "title": "심평원 이수연 상임감사,직무청렴계약 체결",
+      "url": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=12015&pageIndex=1&pageIndex2=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "hira.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "건강보험심사평가원",
+      "type": "준정부기관",
+      "date": "2026-12-23",
+      "title": "심평원 강원본부, ‘사랑의 연탄 나눔’ 으로 지역사회 취약계층 겨울나기 지원",
+      "url": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=12014&pageIndex=1&pageIndex2=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "hira.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
     {
       "agency": "한국철도공사",
       "type": "공기업",
@@ -1569,6 +1764,30 @@
       "url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29569&mId=0701030000&ptIdx=282",
       "source": "기관 공식 보도자료 게시판",
       "officialDomain": "kamco.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국철도공사",
+      "type": "공기업",
+      "date": "2026-12-16",
+      "title": "--> 한국철도공사-국가철도공단, 철도자산 공동 개발 본격 추진",
+      "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=ng8Vf5ZSlzYm88G4xfO8gwmdW92ui5OwjSR1cy176BPMj7rKjIdUBQc8GvJ34yd9?key=911&bbsNo=199&nttNo=27709&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "korail.com",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한전KPS",
+      "type": "공기업",
+      "date": "2026-12-16",
+      "title": "한전KPS, 브라질·UAE·루마니아 넘어 체코까지 글로벌 원전정비 시장 절대강자로 자리매김 2026-12-16",
+      "url": "https://www.kps.co.kr/web/Board/49425/detailView.do?pageIndex=1&menu=2468",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kps.co.kr",
       "tags": [
         "보도자료"
       ]

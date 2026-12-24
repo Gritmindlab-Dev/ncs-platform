@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-24T06:16:04.865842+00:00",
+  "generatedAt": "2026-12-24T14:01:43.233219+00:00",
   "source": "verified official press-release boards only",
   "configuredAgencyCount": 35,
   "totalAgencyCount": 91,
-  "successfulAgencyCount": 17,
-  "itemCount": 2194,
+  "successfulAgencyCount": 18,
+  "itemCount": 2203,
   "health": [
     {
       "agency": "한국전력공사",
@@ -128,8 +128,8 @@
     },
     {
       "agency": "한국자산관리공사",
-      "status": "error",
-      "message": "GET 실패: <urlopen error timed out>"
+      "status": "ok",
+      "itemCount": 10
     },
     {
       "agency": "한국가스안전공사",
@@ -144,7 +144,7 @@
     {
       "agency": "대한무역투자진흥공사",
       "status": "ok",
-      "itemCount": 7
+      "itemCount": 6
     },
     {
       "agency": "한국농수산식품유통공사",
@@ -554,6 +554,80 @@
     {
       "agency": "한국철도공사",
       "type": "공기업",
+      "date": "2026-12-24",
+      "title": "--> 코레일 철도박물관, “2030년에 새롭게 다시 만나요” 새글",
+      "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=lkNPgZ3NhUoo78CAxQTPVDsjVTKl0WXvL1wbShua4x9t74Ujjn3iEfUOd9sTzzBL?key=911&bbsNo=199&nttNo=27760&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "korail.com",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국수력원자력",
+      "type": "공기업",
+      "date": "2026-12-24",
+      "title": "--> 보도 한국수력원자력, 국가핵심기반 재난관리평가 대통령 표창 수상 한국수력원자력, 국가핵심기반 재난관리평가 대통령 표창 수상 한국수력원자력(사장 김회천, 이하 한수원)이 행정안전부 주관 ‘2026년 국가핵심기반 재난관리평가’에서 대통령 표창을 수상했다. 이번 수상은 2010년 국가핵심기반 재난관리평가가 도입된 이후 한수원이 처음으로 대통령 표창을 받은 것으로, 국가 전력공급의 중추적 역할을 수행하는 한수원의 우수한 재난관리 역량을 대외적... 작성일 : 2026-12-24",
+      "url": "https://www.khnp.co.kr/main/selectBbsNttView.do?key=2289&bbsNo=71&nttNo=78443&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khnp.co.kr",
+      "tags": [
+        "보도자료",
+        "안전"
+      ]
+    },
+    {
+      "agency": "국민건강보험공단",
+      "type": "준정부기관",
+      "date": "2026-12-24",
+      "title": "국민건강보험공단, 비대면진료 제도화에 따른 ‘비대면진료 지원 서비스’ 개시",
+      "url": "https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11016175&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "nhis.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국자산관리공사",
+      "type": "준정부기관",
+      "date": "2026-12-24",
+      "title": "캠코, 금융 실무경험 갖춘 직원 23명 ‘기업회생 전문가’로 양성 새 글",
+      "url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29613&mId=0701030000&ptIdx=282",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kamco.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "건강보험심사평가원",
+      "type": "준정부기관",
+      "date": "2026-12-24",
+      "title": "심평원 조직개편, AI 기반 심사 혁신과국민 체감을 중심에 둔 정책 평가 추진",
+      "url": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=12019&pageIndex=1&pageIndex2=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "hira.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "공무원연금공단",
+      "type": "준정부기관",
+      "date": "2026-12-24",
+      "title": "공무원연금공단, 천안상록리조트에 담은 안전의 온기",
+      "url": "https://www.geps.or.kr/notiCommunication_news/44260?curPage=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "geps.or.kr",
+      "tags": [
+        "보도자료",
+        "안전"
+      ]
+    },
+    {
+      "agency": "한국철도공사",
+      "type": "공기업",
       "date": "2026-12-23",
       "title": "--> “기차로 한국의 겨울 만끽”…코레일, 외국인 맞춤 여행 추천 새글",
       "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=ng8Vf5ZSlzYm88G4xfO8gwmdW92ui5OwjSR1cy176BPMj7rKjIdUBQc8GvJ34yd9?key=911&bbsNo=199&nttNo=27751&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
@@ -880,6 +954,31 @@
       "tags": [
         "보도자료",
         "안전"
+      ]
+    },
+    {
+      "agency": "한국자산관리공사",
+      "type": "준정부기관",
+      "date": "2026-12-23",
+      "title": "2027년에도 새출발기금은 중단없이 계속됩니다",
+      "url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29612&mId=0701030000&ptIdx=282",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kamco.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국자산관리공사",
+      "type": "준정부기관",
+      "date": "2026-12-23",
+      "title": "캠코, ‘청년 드림(Dream) 공간’ 개소... 유휴 국유재산을 청년의 새로운 기회 공간으로",
+      "url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29610&mId=0701030000&ptIdx=282",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kamco.or.kr",
+      "tags": [
+        "보도자료",
+        "청년"
       ]
     },
     {
@@ -1805,6 +1904,18 @@
       "url": "https://www.kps.co.kr/web/Board/49446/detailView.do?pageIndex=1&menu=2468",
       "source": "기관 공식 보도자료 게시판",
       "officialDomain": "kps.co.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국철도공사",
+      "type": "공기업",
+      "date": "2026-12-17",
+      "title": "--> 코레일, ‘제2회 미래철도 자문위원회’ 개최",
+      "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=lkNPgZ3NhUoo78CAxQTPVDsjVTKl0WXvL1wbShua4x9t74Ujjn3iEfUOd9sTzzBL?key=911&bbsNo=199&nttNo=27713&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "korail.com",
       "tags": [
         "보도자료"
       ]

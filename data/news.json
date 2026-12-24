@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-23T13:59:28.506075+00:00",
+  "generatedAt": "2026-12-24T06:16:04.865842+00:00",
   "source": "verified official press-release boards only",
   "configuredAgencyCount": 35,
   "totalAgencyCount": 91,
   "successfulAgencyCount": 17,
-  "itemCount": 2180,
+  "itemCount": 2194,
   "health": [
     {
       "agency": "한국전력공사",
@@ -118,8 +118,8 @@
     },
     {
       "agency": "기술보증기금",
-      "status": "error",
-      "message": "GET 실패: <urlopen error timed out>"
+      "status": "ok",
+      "itemCount": 10
     },
     {
       "agency": "예금보험공사",
@@ -128,8 +128,8 @@
     },
     {
       "agency": "한국자산관리공사",
-      "status": "ok",
-      "itemCount": 10
+      "status": "error",
+      "message": "GET 실패: <urlopen error timed out>"
     },
     {
       "agency": "한국가스안전공사",
@@ -144,7 +144,7 @@
     {
       "agency": "대한무역투자진흥공사",
       "status": "ok",
-      "itemCount": 10
+      "itemCount": 7
     },
     {
       "agency": "한국농수산식품유통공사",
@@ -466,6 +466,94 @@
     {
       "agency": "한국철도공사",
       "type": "공기업",
+      "date": "2026-12-24",
+      "title": "--> 코레일, 2026년 임금 및 단체협약 체결 새글",
+      "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=VquH9sM6FTr1FcRRAFOcLygaO5FACbNlWYUavAM1yjHNrrqXjwl2MvjbuH1M7rr5?key=911&bbsNo=199&nttNo=27758&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "korail.com",
+      "tags": [
+        "보도자료",
+        "협약"
+      ]
+    },
+    {
+      "agency": "한국장학재단",
+      "type": "준정부기관",
+      "date": "2026-12-24",
+      "title": "[보도자료] 한국장학재단, 6년 연속 공정채용 우수기관 인증 획득! 2026.12.24.",
+      "url": "https://www.kosaf.go.kr/ko/info.do?mode=view&searchStr=&searchType=&page=1&ctgrId1=&ctgrId2=&seqNo=21613&pg=press01_02",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kosaf.go.kr",
+      "tags": [
+        "보도자료",
+        "채용"
+      ]
+    },
+    {
+      "agency": "한국장학재단",
+      "type": "준정부기관",
+      "date": "2026-12-24",
+      "title": "[보도자료] 한국장학재단 부산청년창업센터 입주기업 플로리프트랩, 부산 대학 창업리그서 수상 2026.12.24.",
+      "url": "https://www.kosaf.go.kr/ko/info.do?mode=view&searchStr=&searchType=&page=1&ctgrId1=&ctgrId2=&seqNo=21612&pg=press01_02",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kosaf.go.kr",
+      "tags": [
+        "보도자료",
+        "청년"
+      ]
+    },
+    {
+      "agency": "예금보험공사",
+      "type": "기타공공기관",
+      "date": "2026-12-24",
+      "title": "예보, 생성형 AI 기반 대국민 안내 서비스 개시",
+      "url": "https://www.kdic.or.kr/di/medi/selectPbcrBbsDtl.do?bbsSeCd=bodo&cdVl=bodo&pstNo=60449",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kdic.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한전KPS",
+      "type": "공기업",
+      "date": "2026-12-24",
+      "title": "한전KPS-경상북도-영덕군, 재생에너지 산업활성화 맞손 새 글 2026-12-24",
+      "url": "https://www.kps.co.kr/web/Board/49453/detailView.do?pageIndex=1&menu=2468",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kps.co.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국전기안전공사",
+      "type": "준정부기관",
+      "date": "2026-12-24",
+      "title": "한국전기안전공사, 가로등·교통신호등 감전사고 예방 …원격점검 전국 확대",
+      "url": "https://www.kesco.or.kr/bbs/selectBbs.do?bbs_code=MKB00002&bbs_seq=172372&currentPage=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kesco.or.kr",
+      "tags": [
+        "보도자료",
+        "안전"
+      ]
+    },
+    {
+      "agency": "한국관광공사",
+      "type": "준정부기관",
+      "date": "2026-12-24",
+      "title": "한국관광공사, ‘외래객 수도권과 지역 방문 비중 5:5 목표’로 달린다",
+      "url": "https://knto.or.kr/pressRelease/551017?srchCtgry=&srchStdg=&fieldTy=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "knto.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국철도공사",
+      "type": "공기업",
       "date": "2026-12-23",
       "title": "--> “기차로 한국의 겨울 만끽”…코레일, 외국인 맞춤 여행 추천 새글",
       "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=ng8Vf5ZSlzYm88G4xfO8gwmdW92ui5OwjSR1cy176BPMj7rKjIdUBQc8GvJ34yd9?key=911&bbsNo=199&nttNo=27751&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
@@ -757,6 +845,44 @@
       ]
     },
     {
+      "agency": "한국장학재단",
+      "type": "준정부기관",
+      "date": "2026-12-23",
+      "title": "[보도자료] 한국장학재단, 2026 대한민국 인재상 시상식 개최 2026.12.23.",
+      "url": "https://www.kosaf.go.kr/ko/info.do?mode=view&searchStr=&searchType=&page=1&ctgrId1=&ctgrId2=&seqNo=21606&pg=press01_02",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kosaf.go.kr",
+      "tags": [
+        "보도자료",
+        "인재"
+      ]
+    },
+    {
+      "agency": "기술보증기금",
+      "type": "준정부기관",
+      "date": "2026-12-23",
+      "title": "기보, 부산시와 동남권 최초 부산형 버드 프로그램 도입",
+      "url": "https://www.kibo.or.kr/main/board/boardType05.do?mode=view&articleNo=69220&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kibo.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "공무원연금공단",
+      "type": "준정부기관",
+      "date": "2026-12-23",
+      "title": "공무원연금공단, “안전에는 노사가 따로 없다”… 노사 공동 안전보건경영방침 선포",
+      "url": "https://www.geps.or.kr/notiCommunication_news/44274?curPage=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "geps.or.kr",
+      "tags": [
+        "보도자료",
+        "안전"
+      ]
+    },
+    {
       "agency": "한국철도공사",
       "type": "공기업",
       "date": "2026-12-22",
@@ -1000,6 +1126,18 @@
       ]
     },
     {
+      "agency": "한전KPS",
+      "type": "공기업",
+      "date": "2026-12-22",
+      "title": "한전KPS, 아동·청소년을 위한 ‘산타원정대’ 활동 새 글 2026-12-22",
+      "url": "https://www.kps.co.kr/web/Board/49449/detailView.do?pageIndex=1&menu=2468",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kps.co.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
       "agency": "주택도시보증공사",
       "type": "공기업",
       "date": "2026-12-21",
@@ -1230,6 +1368,18 @@
       "url": "https://www.geps.or.kr/notiCommunication_news/44218?curPage=1",
       "source": "기관 공식 보도자료 게시판",
       "officialDomain": "geps.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한전KPS",
+      "type": "공기업",
+      "date": "2026-12-21",
+      "title": "한전KPS, 대국민 윤리·인권 공모전 ‘Interesting KPS’ 시행 새 글 2026-12-21",
+      "url": "https://www.kps.co.kr/web/Board/49448/detailView.do?pageIndex=1&menu=2468",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kps.co.kr",
       "tags": [
         "보도자료"
       ]
@@ -1479,6 +1629,18 @@
       ]
     },
     {
+      "agency": "한전KPS",
+      "type": "공기업",
+      "date": "2026-12-18",
+      "title": "한전KPS, 갯벌 생태계 보전·복원 위한 상생협력 MOU 체결 새 글 2026-12-18",
+      "url": "https://www.kps.co.kr/web/Board/49447/detailView.do?pageIndex=1&menu=2468",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kps.co.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
       "agency": "한국수력원자력",
       "type": "공기업",
       "date": "2026-12-17",
@@ -1631,6 +1793,18 @@
       "url": "https://www.kotra.or.kr/module/ntt/unity/selectNttDetailAjax.do?siteSeq=20000002134&bbsSeq=20000026822&pageIndex=1&menuSeq=41000022002&pageMode=B&sitecntntsSeq=20000004864&tabTyCode=dataManage&mngrAt=N&nttSeq=29818",
       "source": "기관 공식 보도자료 게시판",
       "officialDomain": "kotra.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한전KPS",
+      "type": "공기업",
+      "date": "2026-12-17",
+      "title": "한전KPS, 7조2,910억원 규모 서남권 해상풍력사업 참여 2026-12-17",
+      "url": "https://www.kps.co.kr/web/Board/49446/detailView.do?pageIndex=1&menu=2468",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kps.co.kr",
       "tags": [
         "보도자료"
       ]

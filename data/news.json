@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-24T14:01:43.233219+00:00",
+  "generatedAt": "2026-12-25T06:11:31.961361+00:00",
   "source": "verified official press-release boards only",
   "configuredAgencyCount": 35,
   "totalAgencyCount": 91,
-  "successfulAgencyCount": 18,
-  "itemCount": 2203,
+  "successfulAgencyCount": 16,
+  "itemCount": 2206,
   "health": [
     {
       "agency": "한국전력공사",
@@ -19,7 +19,7 @@
     {
       "agency": "한국도로공사",
       "status": "error",
-      "message": "GET 실패: <urlopen error timed out>"
+      "message": "게시판 구조에서 항목을 찾지 못함 (규칙 재확인 필요)"
     },
     {
       "agency": "한국철도공사",
@@ -143,8 +143,8 @@
     },
     {
       "agency": "대한무역투자진흥공사",
-      "status": "ok",
-      "itemCount": 6
+      "status": "error",
+      "message": "GET 실패: <urlopen error timed out>"
     },
     {
       "agency": "한국농수산식품유통공사",
@@ -178,8 +178,8 @@
     },
     {
       "agency": "공무원연금공단",
-      "status": "ok",
-      "itemCount": 10
+      "status": "error",
+      "message": "GET 실패: <urlopen error timed out>"
     },
     {
       "agency": "정보통신기획평가원",
@@ -219,7 +219,7 @@
     {
       "agency": "한국해양교통안전공단",
       "status": "error",
-      "message": "게시판 구조에서 항목을 찾지 못함 (규칙 재확인 필요)"
+      "message": "GET 실패: <urlopen error timed out>"
     },
     {
       "agency": "한전KDN",
@@ -623,6 +623,18 @@
       "tags": [
         "보도자료",
         "안전"
+      ]
+    },
+    {
+      "agency": "한국자산관리공사",
+      "type": "준정부기관",
+      "date": "2026-12-24",
+      "title": "캠코, 금융 실무경험 갖춘 직원 23명 ‘기업회생 전문가’로 양성",
+      "url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29613&mId=0701030000&ptIdx=282",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kamco.or.kr",
+      "tags": [
+        "보도자료"
       ]
     },
     {
@@ -1732,6 +1744,30 @@
       "type": "공기업",
       "date": "2026-12-18",
       "title": "한전KPS, 갯벌 생태계 보전·복원 위한 상생협력 MOU 체결 새 글 2026-12-18",
+      "url": "https://www.kps.co.kr/web/Board/49447/detailView.do?pageIndex=1&menu=2468",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kps.co.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국철도공사",
+      "type": "공기업",
+      "date": "2026-12-18",
+      "title": "--> 코레일 “국민이 뽑는 올해 최고의 철도 서비스는?”",
+      "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=zU99Wo5CeLh2jBto39fKkmpEA6hxez9qwFeyOa41Vjb89y55jUvcFab7X1ePCDD7?key=911&bbsNo=199&nttNo=27715&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "korail.com",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한전KPS",
+      "type": "공기업",
+      "date": "2026-12-18",
+      "title": "한전KPS, 갯벌 생태계 보전·복원 위한 상생협력 MOU 체결 2026-12-18",
       "url": "https://www.kps.co.kr/web/Board/49447/detailView.do?pageIndex=1&menu=2468",
       "source": "기관 공식 보도자료 게시판",
       "officialDomain": "kps.co.kr",

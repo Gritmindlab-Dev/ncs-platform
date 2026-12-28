@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-27T13:28:27.809874+00:00",
+  "generatedAt": "2026-12-28T06:50:11.832434+00:00",
   "source": "verified official press-release boards only",
   "configuredAgencyCount": 35,
   "totalAgencyCount": 91,
-  "successfulAgencyCount": 17,
-  "itemCount": 2212,
+  "successfulAgencyCount": 16,
+  "itemCount": 2220,
   "health": [
     {
       "agency": "한국전력공사",
@@ -118,8 +118,8 @@
     },
     {
       "agency": "기술보증기금",
-      "status": "error",
-      "message": "GET 실패: <urlopen error timed out>"
+      "status": "ok",
+      "itemCount": 10
     },
     {
       "agency": "예금보험공사",
@@ -143,8 +143,8 @@
     },
     {
       "agency": "대한무역투자진흥공사",
-      "status": "ok",
-      "itemCount": 10
+      "status": "error",
+      "message": "GET 실패: <urlopen error timed out>"
     },
     {
       "agency": "한국농수산식품유통공사",
@@ -159,7 +159,7 @@
     {
       "agency": "에스알",
       "status": "error",
-      "message": "게시판 구조에서 항목을 찾지 못함 (규칙 재확인 필요)"
+      "message": "GET 실패: <urlopen error timed out>"
     },
     {
       "agency": "한전KPS",
@@ -178,8 +178,8 @@
     },
     {
       "agency": "공무원연금공단",
-      "status": "ok",
-      "itemCount": 10
+      "status": "error",
+      "message": "GET 실패: <urlopen error timed out>"
     },
     {
       "agency": "정보통신기획평가원",
@@ -219,7 +219,7 @@
     {
       "agency": "한국해양교통안전공단",
       "status": "error",
-      "message": "게시판 구조에서 항목을 찾지 못함 (규칙 재확인 필요)"
+      "message": "GET 실패: <urlopen error timed out>"
     },
     {
       "agency": "한전KDN",
@@ -463,6 +463,93 @@
     }
   ],
   "items": [
+    {
+      "agency": "한국수력원자력",
+      "type": "공기업",
+      "date": "2026-12-28",
+      "title": "--> 보도 한국수력원자력, S&P 독자신용등급 8년 만에 상향...'BBB' 획득 한국수력원자력, S&P 독자신용등급 8년 만에 상향...'BBB' 획득 - 무디스에 이어 S&P도 등급 상향... 글로벌 신용평가 3사 공공기관 최고 수준 독자신용도 확보 - 한국수력원자력(사장 김회천, 이하 한수원)의 독자신용등급이 글로벌 신용평가사 S&P로부터 종전 'BBB-'에서 'BBB'로 한 단계 상향됐다. S&P의 상향은 2018년 이후 8년 만으로, 현재 국내 공기업 가운데 독자신용등급 '... 작성일 : 2026-12-28",
+      "url": "https://www.khnp.co.kr/main/selectBbsNttView.do?key=2289&bbsNo=71&nttNo=78452&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khnp.co.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "국민건강보험공단",
+      "type": "준정부기관",
+      "date": "2026-12-28",
+      "title": "국민건강보험공단, 요양병원 간병지원 시범사업 마무리 … 1,788명 간병비 부담 완화",
+      "url": "https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11016199&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "nhis.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "국민건강보험공단",
+      "type": "준정부기관",
+      "date": "2026-12-28",
+      "title": "국민건강보험공단, 건강생활실천지원금제 시범사업 ‘예방형’ 2배 확대",
+      "url": "https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11016192&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "nhis.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국장학재단",
+      "type": "준정부기관",
+      "date": "2026-12-28",
+      "title": "[보도자료] 한국장학재단 부산청년창업센터 입주팀 펠릿, 창업 데모데이 최우수상 수상 2026.12.28.",
+      "url": "https://www.kosaf.go.kr/ko/info.do?mode=view&searchStr=&searchType=&page=1&ctgrId1=&ctgrId2=&seqNo=21617&pg=press01_02",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kosaf.go.kr",
+      "tags": [
+        "보도자료",
+        "청년"
+      ]
+    },
+    {
+      "agency": "기술보증기금",
+      "type": "준정부기관",
+      "date": "2026-12-28",
+      "title": "기보, 서울시교육청과 예비 청년 창업가 육성 나서",
+      "url": "https://www.kibo.or.kr/main/board/boardType05.do?mode=view&articleNo=69366&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kibo.or.kr",
+      "tags": [
+        "보도자료",
+        "청년",
+        "교육"
+      ]
+    },
+    {
+      "agency": "기술보증기금",
+      "type": "준정부기관",
+      "date": "2026-12-28",
+      "title": "기보, 현대차-기아-기업은행과 협력사 경영안정 지원에 나서",
+      "url": "https://www.kibo.or.kr/main/board/boardType05.do?mode=view&articleNo=69365&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kibo.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "건강보험심사평가원",
+      "type": "준정부기관",
+      "date": "2026-12-28",
+      "title": "심평원, 「2027년도 선별집중심사」 대상항목 공개",
+      "url": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=12020&pageIndex=1&pageIndex2=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "hira.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
     {
       "agency": "한국철도공사",
       "type": "공기업",
@@ -1561,6 +1648,18 @@
       "type": "공기업",
       "date": "2026-12-21",
       "title": "한전KPS, 대국민 윤리·인권 공모전 ‘Interesting KPS’ 시행 새 글 2026-12-21",
+      "url": "https://www.kps.co.kr/web/Board/49448/detailView.do?pageIndex=1&menu=2468",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kps.co.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한전KPS",
+      "type": "공기업",
+      "date": "2026-12-21",
+      "title": "한전KPS, 대국민 윤리·인권 공모전 ‘Interesting KPS’ 시행 2026-12-21",
       "url": "https://www.kps.co.kr/web/Board/49448/detailView.do?pageIndex=1&menu=2468",
       "source": "기관 공식 보도자료 게시판",
       "officialDomain": "kps.co.kr",

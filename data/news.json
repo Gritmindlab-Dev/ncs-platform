@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-30T06:40:31.826001+00:00",
+  "generatedAt": "2026-12-30T19:43:43.434166+00:00",
   "source": "verified official press-release boards only",
   "configuredAgencyCount": 35,
   "totalAgencyCount": 91,
-  "successfulAgencyCount": 17,
-  "itemCount": 2266,
+  "successfulAgencyCount": 16,
+  "itemCount": 2272,
   "health": [
     {
       "agency": "한국전력공사",
@@ -118,8 +118,8 @@
     },
     {
       "agency": "기술보증기금",
-      "status": "error",
-      "message": "GET 실패: <urlopen error timed out>"
+      "status": "ok",
+      "itemCount": 10
     },
     {
       "agency": "예금보험공사",
@@ -143,8 +143,8 @@
     },
     {
       "agency": "대한무역투자진흥공사",
-      "status": "ok",
-      "itemCount": 10
+      "status": "error",
+      "message": "GET 실패: <urlopen error timed out>"
     },
     {
       "agency": "한국농수산식품유통공사",
@@ -178,8 +178,8 @@
     },
     {
       "agency": "공무원연금공단",
-      "status": "ok",
-      "itemCount": 10
+      "status": "error",
+      "message": "GET 실패: <urlopen error timed out>"
     },
     {
       "agency": "정보통신기획평가원",
@@ -219,7 +219,7 @@
     {
       "agency": "한국해양교통안전공단",
       "status": "error",
-      "message": "게시판 구조에서 항목을 찾지 못함 (규칙 재확인 필요)"
+      "message": "GET 실패: <urlopen error timed out>"
     },
     {
       "agency": "한전KDN",
@@ -655,6 +655,55 @@
       "url": "https://www.knoc.co.kr/sub11/sub11_1.jsp?page=1&num=1018&mode=view&field=&text=&bid=NEWS&ses=USERSESSION&psize=12",
       "source": "기관 공식 보도자료 게시판",
       "officialDomain": "knoc.co.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "국민건강보험공단",
+      "type": "준정부기관",
+      "date": "2026-12-30",
+      "title": "국민건강보험공단, 비즈니스연속성경영시스템(ISO 22301) 최초 인증 획득",
+      "url": "https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11016334&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "nhis.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국자산관리공사",
+      "type": "준정부기관",
+      "date": "2026-12-30",
+      "title": "캠코, 국유 비상장증권 105개 기업 8,796억 원 규모 공매",
+      "url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29641&mId=0701030000&ptIdx=282",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kamco.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국전기안전공사",
+      "type": "준정부기관",
+      "date": "2026-12-30",
+      "title": "전기안전공사, AI로 법령부터 전기재해 위험까지 한눈에",
+      "url": "https://www.kesco.or.kr/bbs/selectBbs.do?bbs_code=MKB00002&bbs_seq=172415&currentPage=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kesco.or.kr",
+      "tags": [
+        "보도자료",
+        "안전"
+      ]
+    },
+    {
+      "agency": "건강보험심사평가원",
+      "type": "준정부기관",
+      "date": "2026-12-30",
+      "title": "의료용 마약류 DUR 확인 의무화 시행 초기 심평원 제도 안착에 총력",
+      "url": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=12026&pageIndex=1&pageIndex2=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "hira.or.kr",
       "tags": [
         "보도자료"
       ]
@@ -1298,6 +1347,18 @@
       ]
     },
     {
+      "agency": "한전KPS",
+      "type": "공기업",
+      "date": "2026-12-24",
+      "title": "한전KPS-경상북도-영덕군, 재생에너지 산업활성화 맞손 2026-12-24",
+      "url": "https://www.kps.co.kr/web/Board/49453/detailView.do?pageIndex=1&menu=2468",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kps.co.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
       "agency": "한국철도공사",
       "type": "공기업",
       "date": "2026-12-23",
@@ -1659,6 +1720,18 @@
       "date": "2026-12-23",
       "title": "--> “기차로 한국의 겨울 만끽”…코레일, 외국인 맞춤 여행 추천",
       "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=nFYG0EyhCbSVq9gIn8BpLq697mJxjPRbdazJnRR8daLfy5uLjjtKn5BeoMKhfAsG?key=911&bbsNo=199&nttNo=27751&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "korail.com",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국철도공사",
+      "type": "공기업",
+      "date": "2026-12-23",
+      "title": "--> “타고 싶은 열차 댓글로 남기면 ‘관광열차 이용권’ 드려요”",
+      "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=26mtFhsvYFOMQjtEyhQt37uyx1K3Fx0VcvAvP8f4f7TWqlVQjwBwaXgt1yyyhPiD?key=911&bbsNo=199&nttNo=27753&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
       "source": "기관 공식 보도자료 게시판",
       "officialDomain": "korail.com",
       "tags": [

@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-29T20:06:29.416426+00:00",
+  "generatedAt": "2026-12-30T06:40:31.826001+00:00",
   "source": "verified official press-release boards only",
   "configuredAgencyCount": 35,
   "totalAgencyCount": 91,
   "successfulAgencyCount": 17,
-  "itemCount": 2249,
+  "itemCount": 2266,
   "health": [
     {
       "agency": "한국전력공사",
       "status": "error",
-      "message": "GET 실패: HTTP Error 503: Service Unavailable"
+      "message": "게시판 구조에서 항목을 찾지 못함 (규칙 재확인 필요)"
     },
     {
       "agency": "한국수자원공사",
@@ -463,6 +463,202 @@
     }
   ],
   "items": [
+    {
+      "agency": "한국철도공사",
+      "type": "공기업",
+      "date": "2026-12-30",
+      "title": "--> 코레일, 설 연휴 승차권 1월 7일부터 예매 새글",
+      "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=nFYG0EyhCbSVq9gIn8BpLq697mJxjPRbdazJnRR8daLfy5uLjjtKn5BeoMKhfAsG?key=911&bbsNo=199&nttNo=27789&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "korail.com",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국철도공사",
+      "type": "공기업",
+      "date": "2026-12-30",
+      "title": "--> 코레일, 외국인 전용 기차여행상품 첫선…관광·숙박도 한번에 새글",
+      "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=nFYG0EyhCbSVq9gIn8BpLq697mJxjPRbdazJnRR8daLfy5uLjjtKn5BeoMKhfAsG?key=911&bbsNo=199&nttNo=27788&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "korail.com",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "주택도시보증공사",
+      "type": "공기업",
+      "date": "2026-12-30",
+      "title": "HUG, 2026년 중소기업 상생 성과공유회 개최",
+      "url": "https://www.khug.or.kr/hug/web/cs/no/csno000006.jsp?id=45&mode=S&currentPage=1&articleId=38879&t_title=게시물 읽기 (HUG, 2026년 중소기업 상생 성과공유회 개최)",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khug.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "국민건강보험공단",
+      "type": "준정부기관",
+      "date": "2026-12-30",
+      "title": "국민건강보험공단, 2028년도 환산지수 산출 및 개편 연구 착수",
+      "url": "https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11016325&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "nhis.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "국민건강보험공단",
+      "type": "준정부기관",
+      "date": "2026-12-30",
+      "title": "국민건강보험공단, 「2025 건강검진 통계연보」 발간",
+      "url": "https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11016272&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "nhis.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국장학재단",
+      "type": "준정부기관",
+      "date": "2026-12-30",
+      "title": "[보도자료] 한국장학재단 '2026년 비상대비훈련 유공' 행정안전부 장관 표창 수상 2026.12.30.",
+      "url": "https://www.kosaf.go.kr/ko/info.do?mode=view&searchStr=&searchType=&page=1&ctgrId1=&ctgrId2=&seqNo=21633&pg=press01_02",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kosaf.go.kr",
+      "tags": [
+        "보도자료",
+        "안전"
+      ]
+    },
+    {
+      "agency": "한국장학재단",
+      "type": "준정부기관",
+      "date": "2026-12-30",
+      "title": "[보도자료] 한국장학재단, 재정경제부 주관 2026년 대국민 체감형 서비스 및 데이터협업과제 선정 2026.12.30.",
+      "url": "https://www.kosaf.go.kr/ko/info.do?mode=view&searchStr=&searchType=&page=1&ctgrId1=&ctgrId2=&seqNo=21632&pg=press01_02",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kosaf.go.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국자산관리공사",
+      "type": "준정부기관",
+      "date": "2026-12-30",
+      "title": "캠코, 국유 비상장증권 105개 기업 8,796억 원 규모 공매 새 글",
+      "url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29641&mId=0701030000&ptIdx=282",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kamco.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국전기안전공사",
+      "type": "준정부기관",
+      "date": "2026-12-30",
+      "title": "한국전기안전공사, 2급 이상 간부직원 승진·이동 인사",
+      "url": "https://www.kesco.or.kr/bbs/selectBbs.do?bbs_code=MKB00002&bbs_seq=172412&currentPage=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kesco.or.kr",
+      "tags": [
+        "보도자료",
+        "안전"
+      ]
+    },
+    {
+      "agency": "한국전기안전공사",
+      "type": "준정부기관",
+      "date": "2026-12-30",
+      "title": "한국전기안전공사, 안전한국훈련 5년 연속 우수기관 선정",
+      "url": "https://www.kesco.or.kr/bbs/selectBbs.do?bbs_code=MKB00002&bbs_seq=172411&currentPage=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kesco.or.kr",
+      "tags": [
+        "보도자료",
+        "안전"
+      ]
+    },
+    {
+      "agency": "건강보험심사평가원",
+      "type": "준정부기관",
+      "date": "2026-12-30",
+      "title": "심평원, 「2027년도 자동차보험 선별집중심사」 대상항목 공개",
+      "url": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=12025&pageIndex=1&pageIndex2=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "hira.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "건강보험심사평가원",
+      "type": "준정부기관",
+      "date": "2026-12-30",
+      "title": "중환자실 평가, 인력·시설·장비 수준 지속 향상 확인",
+      "url": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=12024&pageIndex=1&pageIndex2=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "hira.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "건강보험심사평가원",
+      "type": "준정부기관",
+      "date": "2026-12-30",
+      "title": "심평원, 약물 과다처방 등 환자안전 위한 사후관리 강화",
+      "url": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=12023&pageIndex=1&pageIndex2=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "hira.or.kr",
+      "tags": [
+        "보도자료",
+        "안전"
+      ]
+    },
+    {
+      "agency": "한국장애인고용공단",
+      "type": "준정부기관",
+      "date": "2026-12-30",
+      "title": "지자체와 협력으로 발달장애인 훈련 기회 넓힌다",
+      "url": "https://www.kead.or.kr/bbs/bodo/bbsView.do?menuId=MENU0893&bbsCnId=218586",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kead.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국관광공사",
+      "type": "준정부기관",
+      "date": "2026-12-30",
+      "title": "아듀 2026! 역대 최대 방한 외래객 돌파",
+      "url": "https://knto.or.kr/pressRelease/551029?srchCtgry=&srchStdg=&fieldTy=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "knto.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국석유공사",
+      "type": "공기업",
+      "date": "2026-12-30",
+      "title": "[보도자료] 한국석유공사, 우수혁신 소기업에게 유가정보..",
+      "url": "https://www.knoc.co.kr/sub11/sub11_1.jsp?page=1&num=1018&mode=view&field=&text=&bid=NEWS&ses=USERSESSION&psize=12",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "knoc.co.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
     {
       "agency": "한국철도공사",
       "type": "공기업",
@@ -1455,6 +1651,18 @@
       "tags": [
         "보도자료",
         "청년"
+      ]
+    },
+    {
+      "agency": "한국철도공사",
+      "type": "공기업",
+      "date": "2026-12-23",
+      "title": "--> “기차로 한국의 겨울 만끽”…코레일, 외국인 맞춤 여행 추천",
+      "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=nFYG0EyhCbSVq9gIn8BpLq697mJxjPRbdazJnRR8daLfy5uLjjtKn5BeoMKhfAsG?key=911&bbsNo=199&nttNo=27751&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "korail.com",
+      "tags": [
+        "보도자료"
       ]
     },
     {

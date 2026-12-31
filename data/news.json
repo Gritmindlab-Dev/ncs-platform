@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-30T19:43:43.434166+00:00",
+  "generatedAt": "2026-12-31T06:32:24.439009+00:00",
   "source": "verified official press-release boards only",
   "configuredAgencyCount": 35,
   "totalAgencyCount": 91,
-  "successfulAgencyCount": 16,
-  "itemCount": 2272,
+  "successfulAgencyCount": 17,
+  "itemCount": 2282,
   "health": [
     {
       "agency": "한국전력공사",
@@ -118,8 +118,8 @@
     },
     {
       "agency": "기술보증기금",
-      "status": "ok",
-      "itemCount": 10
+      "status": "error",
+      "message": "GET 실패: <urlopen error timed out>"
     },
     {
       "agency": "예금보험공사",
@@ -143,8 +143,8 @@
     },
     {
       "agency": "대한무역투자진흥공사",
-      "status": "error",
-      "message": "GET 실패: <urlopen error timed out>"
+      "status": "ok",
+      "itemCount": 10
     },
     {
       "agency": "한국농수산식품유통공사",
@@ -178,8 +178,8 @@
     },
     {
       "agency": "공무원연금공단",
-      "status": "error",
-      "message": "GET 실패: <urlopen error timed out>"
+      "status": "ok",
+      "itemCount": 10
     },
     {
       "agency": "정보통신기획평가원",
@@ -219,7 +219,7 @@
     {
       "agency": "한국해양교통안전공단",
       "status": "error",
-      "message": "GET 실패: <urlopen error timed out>"
+      "message": "게시판 구조에서 항목을 찾지 못함 (규칙 재확인 필요)"
     },
     {
       "agency": "한전KDN",
@@ -466,6 +466,103 @@
     {
       "agency": "한국철도공사",
       "type": "공기업",
+      "date": "2026-12-31",
+      "title": "--> 코레일, ‘이음학교’ 참여 돌봄센터 올해 두 배로 늘었다 새글",
+      "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=ghzClpwQBw2j9zuicjm8Nxci7avg86nRcTEgvbr9cweqaDvkjUwY1IbdDLJuDci1?key=911&bbsNo=199&nttNo=27811&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "korail.com",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국철도공사",
+      "type": "공기업",
+      "date": "2026-12-31",
+      "title": "--> 코레일, ‘열차 승차권 전달하기’ 서비스 ‘비회원’까지 확대 새글",
+      "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=ghzClpwQBw2j9zuicjm8Nxci7avg86nRcTEgvbr9cweqaDvkjUwY1IbdDLJuDci1?key=911&bbsNo=199&nttNo=27792&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "korail.com",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "주택도시보증공사",
+      "type": "공기업",
+      "date": "2026-12-31",
+      "title": "양성화 주택에 거주하던 임차인은 전세보증 신청기한 완화",
+      "url": "https://www.khug.or.kr/hug/web/cs/no/csno000006.jsp?id=45&mode=S&currentPage=1&articleId=38887&t_title=게시물 읽기 (양성화 주택에 거주하던 임차인은 전세보증 신청기한 완화)",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khug.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국수력원자력",
+      "type": "공기업",
+      "date": "2026-12-31",
+      "title": "--> 보도 한국수력원자력, 안전챙김 현장경영으로 한 해 마무리 한국수력원자력, 안전챙김 현장경영으로 한 해 마무리 - 김회천 사장, 포천양수 건설 현장 찾아 동절기 안전 점검 - 한국수력원자력(이하 한수원) 김회천 사장이 2026년 마지막 날인 31일 포천양수발전소 건설 현장을 찾아 ‘안전챙김 현장경영’을 시행했다. 이번 현장경영은 연말연시를 맞아 현장의 안전의식을 다시 한번 다지고, 동절기 건설현장의 위험요인을 사전에 점검하기 위해 마련됐다. 한 해 ... 작성일 : 2026-12-31",
+      "url": "https://www.khnp.co.kr/main/selectBbsNttView.do?key=2289&bbsNo=71&nttNo=78510&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "khnp.co.kr",
+      "tags": [
+        "보도자료",
+        "안전"
+      ]
+    },
+    {
+      "agency": "국민건강보험공단",
+      "type": "준정부기관",
+      "date": "2026-12-31",
+      "title": "「국민건강보험공단 총인건비 운영실태 점검」 감사원 감사 결과 관련",
+      "url": "https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11016342&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "nhis.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "국민건강보험공단",
+      "type": "준정부기관",
+      "date": "2026-12-31",
+      "title": "국민건강보험공단 보건의료인력 인권지원센터, 2026년 성과 발판 삼아 내년 현장지원 더 넓힌다",
+      "url": "https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=view&articleNo=11016363&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "nhis.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국자산관리공사",
+      "type": "준정부기관",
+      "date": "2026-12-31",
+      "title": "캠코, 789억 원 규모 압류재산 759건 공매 새 글",
+      "url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29645&mId=0701030000&ptIdx=282",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kamco.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한전KPS",
+      "type": "공기업",
+      "date": "2026-12-31",
+      "title": "한전KPS, 적재적소 인사 배치…제2 도약 채비 완료 새 글 2026-12-31",
+      "url": "https://www.kps.co.kr/web/Board/49468/detailView.do?pageIndex=1&menu=2468",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kps.co.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국철도공사",
+      "type": "공기업",
       "date": "2026-12-30",
       "title": "--> 코레일, 설 연휴 승차권 1월 7일부터 예매 새글",
       "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=nFYG0EyhCbSVq9gIn8BpLq697mJxjPRbdazJnRR8daLfy5uLjjtKn5BeoMKhfAsG?key=911&bbsNo=199&nttNo=27789&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
@@ -704,6 +801,18 @@
       "url": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020041000100&brdScnBltNo=4&brdBltNo=12026&pageIndex=1&pageIndex2=1",
       "source": "기관 공식 보도자료 게시판",
       "officialDomain": "hira.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "대한무역투자진흥공사",
+      "type": "준정부기관",
+      "date": "2026-12-30",
+      "title": "깐깐해진 미국 통관·물류망 재편 속 ‘수출 물류 4대 전략’ 코트라, 새해 수...",
+      "url": "https://www.kotra.or.kr/module/ntt/unity/selectNttDetailAjax.do?siteSeq=20000002134&bbsSeq=20000026822&pageIndex=1&menuSeq=41000022002&pageMode=B&sitecntntsSeq=20000004864&tabTyCode=dataManage&mngrAt=N&nttSeq=29853",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kotra.or.kr",
       "tags": [
         "보도자료"
       ]
@@ -1356,6 +1465,19 @@
       "officialDomain": "kps.co.kr",
       "tags": [
         "보도자료"
+      ]
+    },
+    {
+      "agency": "한국철도공사",
+      "type": "공기업",
+      "date": "2026-12-24",
+      "title": "--> 코레일, 2026년 임금 및 단체협약 체결",
+      "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=ghzClpwQBw2j9zuicjm8Nxci7avg86nRcTEgvbr9cweqaDvkjUwY1IbdDLJuDci1?key=911&bbsNo=199&nttNo=27758&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "korail.com",
+      "tags": [
+        "보도자료",
+        "협약"
       ]
     },
     {

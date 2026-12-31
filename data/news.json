@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-31T06:32:24.439009+00:00",
+  "generatedAt": "2026-12-31T19:57:50.180738+00:00",
   "source": "verified official press-release boards only",
   "configuredAgencyCount": 35,
   "totalAgencyCount": 91,
   "successfulAgencyCount": 17,
-  "itemCount": 2282,
+  "itemCount": 2292,
   "health": [
     {
       "agency": "한국전력공사",
       "status": "error",
-      "message": "게시판 구조에서 항목을 찾지 못함 (규칙 재확인 필요)"
+      "message": "GET 실패: HTTP Error 503: Service Unavailable"
     },
     {
       "agency": "한국수자원공사",
@@ -118,8 +118,8 @@
     },
     {
       "agency": "기술보증기금",
-      "status": "error",
-      "message": "GET 실패: <urlopen error timed out>"
+      "status": "ok",
+      "itemCount": 10
     },
     {
       "agency": "예금보험공사",
@@ -184,12 +184,12 @@
     {
       "agency": "정보통신기획평가원",
       "status": "error",
-      "message": "POST 실패: Remote end closed connection without response"
+      "message": "POST 실패: HTTP Error 500: Internal Server Error"
     },
     {
       "agency": "한국산림복지진흥원",
-      "status": "ok",
-      "itemCount": 10
+      "status": "error",
+      "message": "GET 실패: HTTP Error 500: Internal Server Error"
     },
     {
       "agency": "한국산업안전보건공단",
@@ -561,6 +561,42 @@
       ]
     },
     {
+      "agency": "기술보증기금",
+      "type": "준정부기관",
+      "date": "2026-12-31",
+      "title": "기보, 임직원과 함께 환아의 배움과 장애인의 자립 응원",
+      "url": "https://www.kibo.or.kr/main/board/boardType05.do?mode=view&articleNo=69442&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kibo.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "기술보증기금",
+      "type": "준정부기관",
+      "date": "2026-12-31",
+      "title": "기보, 청렴한 조직문화 정착에 노사 한뜻",
+      "url": "https://www.kibo.or.kr/main/board/boardType05.do?mode=view&articleNo=69441&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kibo.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "한국자산관리공사",
+      "type": "준정부기관",
+      "date": "2026-12-31",
+      "title": "캠코, 789억 원 규모 압류재산 759건 공매",
+      "url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29645&mId=0701030000&ptIdx=282",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kamco.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
       "agency": "한국철도공사",
       "type": "공기업",
       "date": "2026-12-30",
@@ -818,6 +854,30 @@
       ]
     },
     {
+      "agency": "기술보증기금",
+      "type": "준정부기관",
+      "date": "2026-12-30",
+      "title": "기보, 중소기업 개인정보 보호 역량 강화에 나서",
+      "url": "https://www.kibo.or.kr/main/board/boardType05.do?mode=view&articleNo=69439&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kibo.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "기술보증기금",
+      "type": "준정부기관",
+      "date": "2026-12-30",
+      "title": "기보, 2026년 연말 업무 유공 중기부 장관 표창 수상",
+      "url": "https://www.kibo.or.kr/main/board/boardType05.do?mode=view&articleNo=69438&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kibo.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
       "agency": "한국철도공사",
       "type": "공기업",
       "date": "2026-12-29",
@@ -1056,6 +1116,54 @@
       "url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29636&mId=0701030000&ptIdx=282",
       "source": "기관 공식 보도자료 게시판",
       "officialDomain": "kamco.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "기술보증기금",
+      "type": "준정부기관",
+      "date": "2026-12-29",
+      "title": "기보, 전북도-전북TP와 전북형 버드 프로그램 운영 위해 맞손",
+      "url": "https://www.kibo.or.kr/main/board/boardType05.do?mode=view&articleNo=69437&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kibo.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "기술보증기금",
+      "type": "준정부기관",
+      "date": "2026-12-29",
+      "title": "기보, 재도전 성공기업 ㈜마에스텍 방문해 현장 목소리 청취",
+      "url": "https://www.kibo.or.kr/main/board/boardType05.do?mode=view&articleNo=69436&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kibo.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "기술보증기금",
+      "type": "준정부기관",
+      "date": "2026-12-29",
+      "title": "기보, 수원수사청-상생협력재단과 중소기업 기술보호 협력 강화",
+      "url": "https://www.kibo.or.kr/main/board/boardType05.do?mode=view&articleNo=69435&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kibo.or.kr",
+      "tags": [
+        "보도자료"
+      ]
+    },
+    {
+      "agency": "기술보증기금",
+      "type": "준정부기관",
+      "date": "2026-12-29",
+      "title": "기보, 강원도-기업은행과 강원지역 미래 기반산업 육성 나서",
+      "url": "https://www.kibo.or.kr/main/board/boardType05.do?mode=view&articleNo=69434&article.offset=0&articleLimit=10",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "kibo.or.kr",
       "tags": [
         "보도자료"
       ]
@@ -1478,6 +1586,18 @@
       "tags": [
         "보도자료",
         "협약"
+      ]
+    },
+    {
+      "agency": "한국철도공사",
+      "type": "공기업",
+      "date": "2026-12-24",
+      "title": "--> 코레일 철도박물관, “2030년에 새롭게 다시 만나요”",
+      "url": "https://info.korail.com/info/selectBbsNttView.do;jsessionid=srx311agXuAoaQrZYHg14H7CuJrd41NBBBTBLZ5DGGvPfOTyjAWjONDrY6ek9u0n?key=911&bbsNo=199&nttNo=27760&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+      "source": "기관 공식 보도자료 게시판",
+      "officialDomain": "korail.com",
+      "tags": [
+        "보도자료"
       ]
     },
     {
